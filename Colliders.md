@@ -1,4 +1,4 @@
-# Colliders
+# Prefab Collider Structure
 * [colliders]
   * [collision]
     * (Component: BoxCollider) *
