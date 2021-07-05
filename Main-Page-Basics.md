@@ -50,4 +50,4 @@ Freznosis has made a [video demonstration](https://youtu.be/3_PHQM67WZ4) of the 
 
 ![Select Export Folder](https://foxden.cc/static/derail_valley/CCL/tutorial_select_folder.png)
 
-15) Once your car is finished exporting it is ready to use inside of Derail Valley! It can be spawned using the new mode on the Comms Remote.
+15) The export process might take a minute or so to complete. Once your car is finished exporting though, it is ready to use inside of Derail Valley! It can be spawned using the new mode on the Comms Remote.
