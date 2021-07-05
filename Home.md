@@ -8,7 +8,7 @@
 
 ## Creating Your Custom Car
 
-The car template and exporter Unity package is available in a .7z (7-zip) file under releases. If you need to install the Unity Editor, version 2019.2.21 or 2019.4.22 is recommended (do ***NOT*** use one of the 2020 or newer versions, this could cause compatibility issues).
+The car template and exporter Unity package is available in a zip file under releases. If you need to install the Unity Editor, version 2019.2.21 or 2019.4.22 is recommended (do ***NOT*** use one of the 2020 or newer versions, this could cause compatibility issues).
 
 Freznosis has made a [video demonstration](https://youtu.be/3_PHQM67WZ4) of the export process using the original car loader package.<br>
 *Original notes: "(BEWARE: Video is unedited, I don't have the time to edit it. It is also missing some of the popup windows, but they are self explanatory.)"*
