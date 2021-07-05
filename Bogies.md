@@ -1,4 +1,4 @@
-If you have modified the template to create a custom bogie, then also check the custom bogie box to tell the game to use your meshes instead of the bogies of the base car type. If you are using the default bogies, you don't have to do anything beyond aligning them in the correct locations. Read further for information on how to properly modify the template to use custom bogies.
+If you have modified the template to create a custom bogie, then also check the custom bogie box to tell the game to use your meshes instead of the bogies of the base car type. If you are using the default bogies, you don't have to do anything beyond aligning them in the correct locations. Keep the names BogieF and BogieR so they can be properly replaced in-game. Read further for information on how to properly modify the template to use custom bogies.
 
 ## Example custom bogie object structure (as part of custom car prefab):
 * BogieF *
