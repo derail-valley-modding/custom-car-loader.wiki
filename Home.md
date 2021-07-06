@@ -10,8 +10,7 @@
 
 The car template and exporter Unity package is available in a zip file under releases. If you need to install the Unity Editor, version 2019.2.21 or 2019.4.22 is recommended (do ***NOT*** use one of the 2020 or newer versions, this could cause compatibility issues).
 
-Freznosis has made a [video demonstration](https://youtu.be/3_PHQM67WZ4) of the export process using the original car loader package.<br>
-*Original notes: "(BEWARE: Video is unedited, I don't have the time to edit it. It is also missing some of the popup windows, but they are self explanatory.)"*
+One issue to look out for when creating your model: having your mesh or materials named the same as the car prefab can cause a conflict when loading the car into the game. Make sure to use different names for your assets and prefab!
 
 ### Steps:
 
@@ -51,3 +50,6 @@ Freznosis has made a [video demonstration](https://youtu.be/3_PHQM67WZ4) of the 
 ![Select Export Folder](https://foxden.cc/static/derail_valley/CCL/tutorial_select_folder.png)
 
 15) The export process might take a minute or so to complete. Once your car is finished exporting though, it is ready to use inside of Derail Valley! It can be spawned using the new mode on the Comms Remote.
+
+Freznosis has made a [video demonstration](https://youtu.be/3_PHQM67WZ4) of the export process using the original car loader package.<br>
+*Original notes: "(BEWARE: Video is unedited, I don't have the time to edit it. It is also missing some of the popup windows, but they are self explanatory.)"*
