@@ -32,15 +32,15 @@ One issue to look out for when creating your model: having your mesh or material
 
 ![Create Prefab and AssetBundle](https://foxden.cc/static/derail_valley/CCL/tutorial_prefab_create.png)
 
-7) Right click the TrainCarSetup component and click ***Prepare for Export***. This will bring up a new tool window. Click ***Prepare TrainCar for Export*** to proceed.
+7) Select your car prefab in the scene and under the TrainCarSetup component, click ***Export Car***. This will bring up a new tool window.
 
-8) Setup your settings for the car.<br/>
-***- Identifier*** is the name of your car.<br/>
-***- Type of car*** is the underlying type of car. Pick the type that matches your car the closest.
+8) Check the settings for the car. If anything doesn't look right, you can click "Close" to return to the main editor.<br/>
+***- Identifier*** is the unique name of your car in-game.<br/>
+***- Car underlying type*** is exactly what it says, and is where buffers and default bogies are pulled from. Pick the type that matches your car the closest.
 
 ![Enter Car Export Settings](https://foxden.cc/static/derail_valley/CCL/tutorial_export.png)
 
-9) Click "Finalize TrainCar settings" once you are done entering your new car's info. You can read *[HOW TO EXPORT]* or *[HOW TO AVOID ERRORS]* within the window if you are having any trouble. Finally, click ***Export Train Car*** to proceed to the last step.
+9) Click "Finalize TrainCar settings" once you are satisfied with your new car's info. You can read *[HOW TO EXPORT]* or *[HOW TO AVOID ERRORS]* within the window if you are having any trouble. Finally, click ***Export Train Car*** to proceed to the last step.
 
 11) The export window should popup to your games directory if it exists within the C:/ directory. If not, navigate to your Derail Valley install location and find the custom cars folder:<br/>
 ***.../Derail Valley/Mods/DVCustomCarLoader/Cars/***
