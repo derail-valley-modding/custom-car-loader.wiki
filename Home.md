@@ -2,6 +2,7 @@
 * [Bogies](https://github.com/katycat5e/DVCustomCarLoader/wiki/Bogies)
 * [Colliders](https://github.com/katycat5e/DVCustomCarLoader/wiki/Colliders)
 * [Couplers & Buffers](https://github.com/katycat5e/DVCustomCarLoader/wiki/Couplers-&-Buffers)
+* [Custom Locomotives](https://github.com/katycat5e/DVCustomCarLoader/wiki/Custom-Locomotives)
 
 ## Car Template Basics
 ![Car Template Structure](https://foxden.cc/static/derail_valley/CCL/template_structure.png)
