@@ -8,13 +8,18 @@
     * walkable_capsule
       * (Component: CapsuleCollider)
   * [items]
-    * *seems like children are copy of [walkable]*
+    * *seems like children are copy of [walkable] - if these are excluded from the prefab, CCL will use a copy of [walkable]*
   * [camera dampening]
     * GameObject_1
       * (Component: BoxCollider) - unsure of purpose
   * [bogies] **
     * (Component: CapsuleCollider)
     * (Component: CapsuleCollider)
+* [cab]
+  * teleport_indicator
+    * (Components: MeshFilter & MeshRenderer) - *this is the mesh that will be displayed when hovering the mouse over the cab*
+  * collider
+    * (Component: BoxCollider) - *trigger for cab teleport indication, must have isTrigger = true to not break cab interior!*
 
 \* This seems to be the general bounds of the car, enclosing the main mesh, and is used for the spawner/clear car outlines
 
