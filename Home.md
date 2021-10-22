@@ -1,17 +1,18 @@
-## Sub-Component Descriptions
-* [Bogies](https://github.com/katycat5e/DVCustomCarLoader/wiki/Bogies)
-* [Colliders](https://github.com/katycat5e/DVCustomCarLoader/wiki/Colliders)
-* [Couplers & Buffers](https://github.com/katycat5e/DVCustomCarLoader/wiki/Couplers-&-Buffers)
-* [Custom Locomotives](https://github.com/katycat5e/DVCustomCarLoader/wiki/Custom-Locomotives)
+## Detailed Descriptions
+* [Custom Bogies](https://github.com/katycat5e/DVCustomCarLoader/wiki/Bogies)
+* [Collider Setup](https://github.com/katycat5e/DVCustomCarLoader/wiki/Colliders)
+* [Coupler & Buffer Setup](https://github.com/katycat5e/DVCustomCarLoader/wiki/Couplers-&-Buffers)
+* [Custom Locomotive Simulation Setup](https://github.com/katycat5e/DVCustomCarLoader/wiki/Custom-Locomotives)
+* [Locomotive Interiors & Cab Controls](https://github.com/katycat5e/DVCustomCarLoader/wiki/Loco-Interiors)
+* [VR Support](https://github.com/katycat5e/DVCustomCarLoader/wiki/VR-Support)
 
-## Car Template Basics
-![Car Template Structure](https://foxden.cc/static/derail_valley/CCL/template_structure.png)
-
-## Creating Your Custom Car
+## Custom Car Crash Course
 
 The car template and exporter Unity package is available in a zip file under releases. If you need to install the Unity Editor, version 2019.2.21 or 2019.4.22 is recommended (do ***NOT*** use one of the 2020 or newer versions, this could cause compatibility issues).
 
 One issue to look out for when creating your model: having your mesh or materials named the same as the car prefab can cause a conflict when loading the car into the game. Make sure to use different names for your assets and prefab!
+
+The following steps assume that you've installed the Unity Editor and have created a new project. Before proceeding, if you want your vehicles to be visible in VR, follow the steps on the [VR Support Page](https://github.com/katycat5e/DVCustomCarLoader/wiki/VR-Support)
 
 ### Steps:
 
@@ -26,6 +27,8 @@ One issue to look out for when creating your model: having your mesh or material
 ![Template Instantiation](https://foxden.cc/static/derail_valley/CCL/tutorial_template_drag.png)
 
 4) Right click the car_template you just created in the scene and select ***Unpack Prefab Completely***. This will make sure that the template is preserved for the future. Once unpacked, rename the car_template root transform in the scene to any name that describes your car (this won't be the final name of the car in-game).
+
+![Car Template Structure](https://foxden.cc/static/derail_valley/CCL/template_structure.png)
 
 5) Now you can modify your car object to align with your vision. You'll likely want to replace the meshes first; the template is set up with several different LOD meshes, which can be deleted if you only have a single level of detail (The LODs are managed by an LODGroup component on the root transform). Next, you can align your bogies, couplers, chains, etc. so that they match your new mesh. After aligning the bogies, click AlignBogieColliders on the TrainCarSetup script (on the root transform of your model) to make sure the bogie colliders match the positions of the bogies (see the [Bogies](https://github.com/katycat5e/DVCustomCarLoader/wiki/Bogies) and [Colliders](https://github.com/katycat5e/DVCustomCarLoader/wiki/Colliders) pages for more details).
 
