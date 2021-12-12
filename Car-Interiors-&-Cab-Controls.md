@@ -5,11 +5,58 @@ Cab interiors are handled as a separate object from the main locomotive body. Wh
 ## Controls & Indicators
 The various game scripts referenced below can be found inside CCL_GameScripts.dll, within the Assets/DVCustomCarLoader/Scripts/ folder. These scripts will also appear in the Add New Component > Scripts > CCL_GameScripts menu when editing a GameObject.
 
+All controls and indicators are bound to the locomotive scripts on spawn; this system allows arbitrary numbers of controls and indicators bound to each simulation value. Controls provide the property "Input Binding" which takes one of the available input types. Indicators & Lamps take an Output Binding set to one of the available simulation values. Not all output values are compatible with all indicators; some values are numeric and others are threshold/boolean values.
+
+| Output Value | Gauge Compatible | Lamp Compatible |
+| :-- | :-: | :-: |
+| Couplers (coupling integrity) | | ✔️ |
+| Engine Damage | | ✔️ |
+| Engine Temp | ✔️ | ✔️ |
+| Fuel | ✔️ | ✔️ |
+| Oil | ✔️ | ✔️ |
+| Sand | ✔️ | ✔️ |
+| Wheelslip | | ✔️ |
+| Power On | | ✔️ |
+| Engine On | | ✔️ |
+| Sand Deploy | | ✔️ |
+| Fan | | ✔️ |
+| Brake Pipe | ✔️ | |
+| Brake Reservoir | ✔️ | |
+| Independent Pipe | ✔️ | |
+| Independent Reservoir (not implemented) | ✔️ | |
+| Speed | ✔️ | |
+| Engine RPM | ✔️ | |
+| Engine RPM Gauge | ✔️ | |
+| Headlights | | ✔️ |
+| Cab Lights | | ✔️ |
+| Lights Forward | | ✔️ |
+| Lights Reverse | | ✔️ |
+| Amperage | ✔️ | |
+
 ### Pre-Built Clusters
 For quick setup, some pre-constructed dashboard prefabs are provided under Assets/DVCustomCarLoader/Prefabs/Cab. These include the brake system, throttle, and gauge cluster from the shunter, as well as the control stand and speedometer from the DE6.
 
 ### Copied Controls
-The easiest way to add cab components is by using the CopiedCabControl scripts. These do exactly what they say in the name: they create a copy of a base game control or indicator at transform where the script is attached.
+The easiest way to add cab components is by using the CopiedCabControl scripts. These do exactly what they say in the name: they create a copy of a base game control or indicator at transform where the script is attached. When these scripts are added to an object, they should show gizmos with a rough outline of the real control. You may have to turn on gizmos in the scene window to get them to show up.
 
-### Custom Levers
-Created by applying the LeverSetup script to an empty pivot gameobject located at the pivot point. The actual moving part of the lever can then be added as children of the empty object, containing renderers etc.
+Copyable inputs:
+* CopiedLever
+* CopiedButton
+* CopiedRotary
+* CopiedToggle
+
+Copyable indicators:
+* CopiedGauge
+* CopiedLamp
+
+***
+
+### Custom Controls
+For most of the custom controls, add the script to an transform which will serve as the anchor/pivot point. The moving parts & meshes are then added as children of that transform. All control setup scripts have an Interaction Colliders property, which should consist of references to the objects containing your control's colliders. This is important to ensure that the collider layers are set correctly.
+
+#### Levers/Doors
+Created by applying the LeverSetup script to an empty pivot gameobject located at the pivot point. The actual moving part of the lever can then be added as children of the empty object, containing renderers etc. If you wish to use the lever as a door hinge, set the input binding to None and check the "Track As Door" box.
+![Lever Setup](https://foxden.cc/static/derail_valley/CCL/lever_setup.png)
+
+#### Pullers/Windows
+The puller control starts at its initial position, corresponding to a value of 0. The linear limit property defines the sliding distance along the object's Y axis. If you wish to use a puller control as a sliding window, set the input binding to None and the Track As Window property to true.
