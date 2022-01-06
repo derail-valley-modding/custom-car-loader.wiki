@@ -60,3 +60,6 @@ Created by applying the LeverSetup script to an empty pivot gameobject located a
 
 #### Pullers/Windows
 The puller control starts at its initial position, corresponding to a value of 0. The linear limit property defines the sliding distance along the object's Y axis. If you wish to use a puller control as a sliding window, set the input binding to None and the Track As Window property to true.
+
+#### Exterior prefab doors & windows
+Doors and windows can be added as part of the exterior prefab instead of the interior prefab. However, since the exterior of the car is not set to interactable by default, any door or window objects must be set to layer 13 (the object holding the lever/puller setup plus children). If not set to interactable, the components will not respond to scrolling or clicking.
