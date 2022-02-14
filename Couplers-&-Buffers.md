@@ -10,6 +10,10 @@ The models of the buffer pads (the spring-loaded mushroom-shaped plates) are rep
 
 ![Buffer Plate Objects](https://foxden.cc/static/derail_valley/CCL/buffer_plate.png)
 
+Once your new models are added and aligned, the final step is to adjust the buffer anchors to match the pad positions. These are "buffer anchor left" and "buffer anchor right" under the BuffersAndChainRig child of the coupler rigs. Adjust the Z position so that the anchor is just outside the pad surface, but leave the X and Y dimensions at their original values. The buffer anchors control how the buffers interact with each other while driving, and it seems to be important that they line up along the X axis between different cars.
+
+![Buffer Anchor Alignment](https://foxden.cc/static/derail_valley/CCL/buffer_anchor.png)
+
 # Custom Hose Positions
 The default car template contains both the air hose and MU connector in each coupler rig. If "Use Custom Hose Positions" is checked (the custom buffers box must also be enabled), CCL will use the hose positions provided in your prefab instead of the default locations. If your car is not an MU capable locomotive, the MU connector can be ignored or deleted. Care must be taken when adjusting the connector positions to ensure that the cables can still connect properly in-game.
 
