@@ -4,6 +4,7 @@
 * [Coupler & Buffer Setup](https://github.com/katycat5e/DVCustomCarLoader/wiki/Couplers-&-Buffers)
 * [Custom Locomotive Simulation Setup](https://github.com/katycat5e/DVCustomCarLoader/wiki/Custom-Locomotives)
 * [Locomotive Interiors & Cab Controls](https://github.com/katycat5e/DVCustomCarLoader/wiki/Car-Interiors-&-Cab-Controls)
+* [Lighting, Animation, & Effects](https://github.com/katycat5e/DVCustomCarLoader/wiki/Lighting,-Animations,-&-Effects)
 * [VR Support](https://github.com/katycat5e/DVCustomCarLoader/wiki/VR-Support)
 
 ## Custom Car Crash Course
