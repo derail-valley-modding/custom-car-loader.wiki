@@ -13,7 +13,7 @@ The DrivingAnimation component is intended primarily for controlling the driving
 
 The animation clip mode provides greater flexibility than transform rotation, as you can manipulate many more properties at once. In particular, this allows the creation of running gear animation for steam engines. However, this method comes at the cost of greater setup complexity. For more information on animations in Unity, see the [manual page](https://docs.unity3d.com/Manual/AnimationClips.html).
 
-In order to set up the driving animation, first create a new animation clip in your car folder and name it appropriately. The animation clip is where you will add keyframes describing the changes in component properties over time (see [Animation Window Guide](https://docs.unity3d.com/Manual/AnimationEditorGuide.html) from Unity manual for clip setup).
+In order to set up the driving animation, first create a new animation clip in your car folder and name it appropriately. The animation clip is where you will add keyframes describing the changes in component properties over time (see [Animation Window Guide](https://docs.unity3d.com/Manual/AnimationEditorGuide.html) from Unity manual for clip setup). Your clip should loop over the course of 1 second (1 full revolution per second).
 
 ![Creating an Animation Clip](https://foxden.cc/static/derail_valley/CCL/driver_animation_clip.png)
 
