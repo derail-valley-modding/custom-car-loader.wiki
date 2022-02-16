@@ -9,23 +9,64 @@ When exporting a custom locomotive, ensure that the underlying/base type you've 
 
 ## SimParams Properties
 ### Base Loco Parameters (SimParamsBase)
-| Property | Type | Notes |
-| :-- | :-: | :-- |
-| Required License | enum | Used to determine the necessary license for this loco - not fully implemented |
-| Max Speed | float | Top speed attainable through engine power |
-| Sand Capacity | float | Max sand reservoir fill |
-| Sand Max Flow | float | Max kg/s to sanders |
+| Property | Type | Notes | DE2 Default | DE6 Default | SH282 Default|
+| :-- | :-: | :-- | :-: | :-: | :-: |
+| Required License | enum | Used to determine the necessary license for this loco - not fully implemented | DE2 | DE6 | Steam |
+| Max Speed | float | Top speed attainable through engine power | 120 | 120 | 120 |
+| Sand Capacity | float | Max sand reservoir fill | 200 | 200 | 1200 |
+| Sand Max Flow | float | Max kg/s to sanders | 5 | 5 | 40 |
 | Traction Torque Curve | AnimationCurve | Percent of max tractive effort available to drivers based on speed |
-| Traction Torque Multiplier | float | Maximum applied tractive effort - not the real physical value |
-| Prevent Wheelslip | bool | Whether to simulate infinite friction with track |
-| Friction Coefficient | float | Coefficient of friction between drivers and track |
-| Sand Coefficient | float | Friction multiplier at 100% sand application |
+| Traction Torque Multiplier | float | Maximum applied tractive effort - not the real physical value | 150,000 | 250,000 | 800,000 |
+| Prevent Wheelslip | bool | Whether to simulate infinite friction with track | false | false | false |
+| Friction Coefficient | float | Coefficient of friction between drivers and track | 0.25 | 0.25 | 0.25 |
+| Sand Coefficient | float | Friction multiplier at 100% sand application | 1.5 | 1.5 | 1.5 |
 | Wheelslip To Friction Modifier | AnimationCurve | % of max adhesion per % wheelslip |
 
-<!-- | Sand Valve Speed | float |  | | Brake Power Curve | AnimationCurve | Force applied  | | SlopeCoefficientMultiplier | float |  | -->
+<!-- | Brake Power Curve | AnimationCurve | Force applied  | | SlopeCoefficientMultiplier | float |  | -->
 
 ### Diesel Loco Params (SimParamsDiesel)
-(Under Construction)
+| Property | Type | Notes | DE2 Default | DE6 Default |
+| :-- | :-: | :-- | :-: | :-: |
+| Use Big Diesel Audio | bool | Whether to use DE6 sounds instead of DE2 | false | true |
+| Throttle Up Rate | float | RPM increase rate | 2 | 2 |
+| Throttle Down Rate | float | RPM decrease rate | 2 | 2 |
+| Cold Engine Power Factor | float | Power multiplier when below Max Power Temp | 0.8 | 0.8 |
+| Passive Temp Loss | float | Engine cooling per second | -4 | -5.5 |
+| Has Forward Radiator | bool | Whether engine gains cooling from forward motion | true | false |
+| Forward Movement Temp Loss | float | Extra cooling per second at max speed | -3 | 0 |
+| Idle Temp Gain | float | Idle heating per second | 5 | 5 |
+| Idle Max Temp | float | Idle running temperature | 52 | 52 |
+| Temp Gain Per Rpm | float | Extra heating per second per %(RPM > idle) | 12 | 8 |
+| Max Power Temp | float | Temperature where cold running penalty drops off | 75 | 75 |
+| Fuel Capacity | float | Fuel tank max fill | 2000 | 6000 |
+| Fuel Consumption Base | float | Base fuel use per second | 15 | 35 |
+| Fuel Consumption Max | float | Fuel use multiplier at max RPM | 1 | 1 |
+| Fuel Consumption Min | float | Fuel use multiplier at min RPM | 0.025 | 0.025 |
+| Performance Drop Damage Level | float | Damage % where engine begins seizing up | 0.5 | 0.5 |
+| Oil Capacity | float | Oil tank max fill | 100 | 500 |
+| Oil Consumption Engine Rpm | float | Oil consumption per second at max RPM | 0.3 | 1.0 |
+| Air Compressor Rate | float | Air production per second when running | 0.8 | 0.8 |
+| Sand Valve Speed | float | Sand valve response speed | 10 | 10 |
+
+### Steam Loco Params (SimParamsSteam)
+| Property | Type | Notes | SH282 Default |
+| :-- | :-: | :-- | :-: |
+| Base Air Multiplier | float | Base air flow factor | 0.1 |
+| Blower Air Multiplier | float | Blower air flow factor | 0.4 |
+| Draft Air Multiplier | float | Exhaust draft flow factor | 0.5 |
+| Max Burn Rate | float | Max fuel usage per second | 40 |
+| Firebox Capacity | float | Max fuel you can fit in the firebox | 90 |
+| Auto Fuel Max Per S | float | Max auto stoker fill rate (not fully tested) | 0 |
+| Boiler Water Capacity L | float | Max boiler fill level | 20,000 |
+| Boiler Max Pressure | float | Max boiler pressure | 24 |
+| Vaporization Rate | float | Temperature to steam generation factor | 0.17 |
+| Safety Valve Pressure | float | Safety valve release pressure | 20 |
+| Injector Max Flow LPS | float | Maximum boiler water injection rate | 3,000 |
+| Fuel Type | enum | Whether engine uses coal or oil (oil not fully tested) | Coal |
+| Is Tank Loco | bool | Whether engine uses a tender or internal tanks | false |
+| Bunker Water Capacity | float | (Tank loco) Internal water capacity | 0 |
+| Bunker Fuel Capacity | float | (Tank loco) Internal fuel capacity | 0 |
+| Air Compressor Rate | float | Generation = (boiler pressure - reservoir pressure) * rate | 0.25 |
 
 # Audio
 
