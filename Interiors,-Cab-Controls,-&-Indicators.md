@@ -32,6 +32,13 @@ All controls and indicators are bound to the locomotive scripts on spawn; this s
 | Lights Forward | | ✔️ |
 | Lights Reverse | | ✔️ |
 | Amperage | ✔️ | |
+| FireTemp | ✔️ | |
+| WaterLevel | ✔️ | |
+| BoilerPressure | ✔️ | |
+| FireboxLevel | ✔️ | |
+| Cutoff | ✔️ | |
+| InjectorFlow | ✔️ | |
+| StokerFlow | ✔️ | |
 
 ### Pre-Built Clusters
 For quick setup, some pre-constructed dashboard prefabs are provided under Assets/DVCustomCarLoader/Prefabs/Cab. These include the brake system, throttle, and gauge cluster from the shunter, as well as the control stand and speedometer from the DE6.
