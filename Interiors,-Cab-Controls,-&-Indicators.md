@@ -61,6 +61,10 @@ Copyable indicators:
 ### Custom Controls
 For most of the custom controls, add the script to an transform which will serve as the anchor/pivot point. The moving parts & meshes are then added as children of that transform. All control setup scripts have an Interaction Colliders property, which should consist of references to the objects containing your control's colliders. This is important to ensure that the collider layers are set correctly.
 
+Controls also have a static interaction area property that enables a larger interaction area - this is useful for levers as it allows manipulation without hovering precisely over the handle. Simply create a gameobject with an attached collider and assign it to the Static Interaction Area property.
+
+![Static Interaction Area](https://foxden.cc/static/derail_valley/CCL/control_static_interaction.png)
+
 #### Levers/Doors
 Created by applying the LeverSetup script to an empty pivot gameobject located at the pivot point. The actual moving part of the lever can then be added as children of the empty object, containing renderers etc. If you wish to use the lever as a door hinge, set the input binding to None and check the "Track As Door" box.
 ![Lever Setup](https://foxden.cc/static/derail_valley/CCL/lever_setup.png)
