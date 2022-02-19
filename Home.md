@@ -15,7 +15,7 @@ One issue to look out for when creating your model: having your mesh or material
 
 The following steps assume that you've installed the Unity Editor and have created a new project. Before proceeding, if you want your vehicles to be visible in VR, follow the steps on the [VR Support Page](https://github.com/katycat5e/DVCustomCarLoader/wiki/VR-Support)
 
-### Steps:
+**Steps:**
 
 1) Open your Unity project. Import CUSTOM_CAR_LOADER.unitypackage into your project (right-click on your Assets folder in the Project tab and select ***Import Package > Custom package...***).
 
