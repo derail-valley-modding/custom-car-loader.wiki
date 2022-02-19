@@ -87,6 +87,6 @@ Doors and windows can be added as part of the exterior prefab instead of the int
 A prefab for adding a firebox is provided under Prefabs -> Cab. You can simply add this prefab as a child of your steam engine interior and the supporting scripts will be added at startup. You can scale and move the firebox object to align it with your model; the red outline is the approximate area where coal can be added.
 
 ## Coal Piles
-The location where coal is picked up onto a shovel is specified with the Coal Pile Setup component. Create a child of the interior prefab and add a Coal Pile Setup and a Capsule Collider that defines the pile area. This component should be on your locomotive, not the tender, even if it is not a tank engine.
+The location where coal is picked up onto a shovel is specified with the Coal Pile Setup component. Create a child of the interior prefab and add a Coal Pile Setup and a Capsule Collider that defines the pile area. This component should be on your locomotive, not the tender, even if it is not a tank engine. Note: coal piles are not yet fully implemented for VR support.
 
 ![Coal Pile Collider](https://foxden.cc/static/derail_valley/CCL/coal_pile.png)
