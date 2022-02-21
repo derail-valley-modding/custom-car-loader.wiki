@@ -21,6 +21,6 @@ The next step is to create an Animation Controller, again in the car folder (vis
 
 ![Setting up Animator](https://foxden.cc/static/derail_valley/CCL/driver_animator_setup.png)
 
-Return to the scene view and drag the Animation Controller asset from the folder view into the component list for your prefab root (make sure you are editing the prefab, not object instance). This will create an Animator component with your animation controller assigned to it. Check that the other properties are set like in the image below. Finally, you can now assign this Animator to your Driving Animation Setup - remember that you might need to change the size of the animators array.
+Return to the scene view and drag the Animation Controller asset from the folder view into the component list for your prefab root (make sure you are editing the prefab, not object instance). This will create an Animator component with your animation controller assigned to it. If the animator isn't created by dragging, manually add an Animator component and assign the animator controller to it. Check that the other properties are set like in the image below. Finally, you can now assign this Animator to your Driving Animation Setup - remember that you might need to change the size of the animators array.
 
 ![Animator Component](https://foxden.cc/static/derail_valley/CCL/driver_animator_component.png)
