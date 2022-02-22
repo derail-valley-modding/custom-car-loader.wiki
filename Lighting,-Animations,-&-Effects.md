@@ -17,7 +17,7 @@ In order to set up the driving animation, first create a new animation clip in y
 
 ![Creating an Animation Clip](https://foxden.cc/static/derail_valley/CCL/driver_animation_clip.png)
 
-The next step is to create an Animation Controller, again in the car folder (visible in menu above). After creating the controller, double click it to open the Animator view and drag in your animation clip to create a new state. Create transitions from Entry and Any State to your clip (by right clicking on them) if they don't already exist. Finally, add a new float parameter by clicking the small plus symbol in the left panel (shown by red arrow below). Name the parameter "SpeedMultiplier" (case sensitive).
+The next step is to create an Animation Controller, again in the car folder (visible in menu above). After creating the controller, double click it to open the Animator view and drag in your animation clip to create a new state. Create transitions from Entry and Any State to your clip (by right clicking on them) if they don't already exist. Finally, add a new float parameter by clicking the small plus symbol in the left panel (shown by red arrow below). Name the parameter "SpeedMultiplier" (case sensitive). Select your the state bubble for your animation clip and in the inspector set the speed multiplier to your new parameter.
 
 ![Setting up Animator](https://foxden.cc/static/derail_valley/CCL/driver_animator_setup.png)
 
