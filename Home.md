@@ -33,28 +33,19 @@ The following steps assume that you've installed the Unity Editor and have creat
 
 5) Now you can modify your car object to align with your vision. You'll likely want to replace the meshes first; the template is set up with several different LOD meshes, which can be deleted if you only have a single level of detail (The LODs are managed by an LODGroup component on the root transform - if you only have one LOD, delete the LODGroup). Next, you can align your bogies, couplers, chains, etc. so that they match your new mesh. After aligning the bogies, click AlignBogieColliders on the TrainCarSetup script (on the root transform of your model) to make sure the bogie colliders match the positions of the bogies (see the [Bogies](https://github.com/katycat5e/DVCustomCarLoader/wiki/Bogies) and [Colliders](https://github.com/katycat5e/DVCustomCarLoader/wiki/Colliders) pages for more details).
 
-6) Once you've aligned things to your liking, turn your car into a prefab by dragging the root of the object from the scene hierarchy into your workspace folder in the project view. If successful, your object should turn blue in the scene hierarchy. Select the root object in the scene again, and under the TrainCarSetup component click CreateAssetBundleForTrainCar.
+6) Select your car in the scene and under the TrainCarSetup component, click ***Export Car***. This will bring up the car validator which will run some basic checks on your car structure. If any issues are found, they will be indicated here. Click Continue Export to proceed to the final export window.
 
-![Create Prefab and AssetBundle](https://foxden.cc/static/derail_valley/CCL/tutorial_prefab_create.png)
+![Car Validator](https://foxden.cc/static/derail_valley/CCL/car_validator.png)
 
-7) Select your car prefab in the scene and under the TrainCarSetup component, click ***Export Car***. This will bring up a new tool window.
+![Enter Car Export Settings](https://foxden.cc/static/derail_valley/CCL/export_window.png)
 
-8) Check the settings for the car. If anything doesn't look right, you can click "Close" to return to the main editor.<br/>
-***- Identifier*** is the unique name of your car in-game.<br/>
-***- Car underlying type*** is exactly what it says, and is where buffers and default bogies are pulled from. Pick the type that matches your car the closest.
+7) Click "Finalize TrainCar settings" once you are ready to export. You can read *[HOW TO EXPORT]* or *[HOW TO AVOID ERRORS]* within the window if you are having any trouble. You can check "Open build folder after export" if you want to see the results of the export.
 
-![Enter Car Export Settings](https://foxden.cc/static/derail_valley/CCL/tutorial_export.png)
-
-9) Click "Finalize TrainCar settings" once you are satisfied with your new car's info. You can read *[HOW TO EXPORT]* or *[HOW TO AVOID ERRORS]* within the window if you are having any trouble. Finally, click ***Export Train Car*** to proceed to the last step.
-
-11) The export window should popup to your games directory if it exists within the C:/ directory. If not, navigate to your Derail Valley install location and find the custom cars folder:<br/>
+8) The export window should open to your Derail Valley directory if it exists within the C:/ drive. If not, navigate to your Derail Valley install location and find the custom cars folder:<br/>
 ***.../Derail Valley/Mods/DVCustomCarLoader/Cars/***
 
-14) Create a new folder inside of the Cars folder to hold your new car. (You can reuse the same folder if this is not the first time exporting; the previous contents will be cleared though!). Make sure you select or open the folder for your car and that the name is displayed in the bottom of the selection dialog.
+9) Create a new folder inside of the Cars folder to hold your new car. (You can reuse the same folder if this is not the first time exporting; the previous contents will be cleared though!). Make sure you select or open the folder for your car and that the name is displayed in the bottom of the selection dialog.
 
 ![Select Export Folder](https://foxden.cc/static/derail_valley/CCL/tutorial_select_folder.png)
 
-15) The export process might take a minute or so to complete. Once your car is finished exporting though, it is ready to use inside of Derail Valley! It can be spawned using the new mode on the Comms Remote.
-
-Freznosis has made a [video demonstration](https://youtu.be/3_PHQM67WZ4) of the export process using the original car loader package.<br>
-*Original notes: "(BEWARE: Video is unedited, I don't have the time to edit it. It is also missing some of the popup windows, but they are self explanatory.)"*
+10) The export process might take a minute or so to complete. Once your car is finished exporting though, it is ready to use inside of Derail Valley! It can be spawned using the car spawner mode of the comms remote - make sure it is enabled in the ESC menu settings.
