@@ -1,13 +1,4 @@
-## Detailed Descriptions
-* [Custom Bogies](https://github.com/katycat5e/DVCustomCarLoader/wiki/Bogies)
-* [Collider Setup](https://github.com/katycat5e/DVCustomCarLoader/wiki/Colliders)
-* [Coupler & Buffer Setup](https://github.com/katycat5e/DVCustomCarLoader/wiki/Couplers-&-Buffers)
-* [Custom Locomotive Simulation Setup](https://github.com/katycat5e/DVCustomCarLoader/wiki/Custom-Locomotives)
-* [Locomotive Interiors & Cab Controls](https://github.com/katycat5e/DVCustomCarLoader/wiki/Car-Interiors-&-Cab-Controls)
-* [Lighting, Animation, & Effects](https://github.com/katycat5e/DVCustomCarLoader/wiki/Lighting,-Animations,-&-Effects)
-* [VR Support](https://github.com/katycat5e/DVCustomCarLoader/wiki/VR-Support)
-
-## Custom Car Crash Course
+# Custom Car Crash Course
 
 The car template and exporter Unity package is available in a zip file under releases. If you need to install the Unity Editor, version 2019.2.21 or 2019.4.22 is recommended (do ***NOT*** use one of the 2020 or newer versions, this could cause compatibility issues).
 
