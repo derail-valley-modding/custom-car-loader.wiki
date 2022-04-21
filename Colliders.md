@@ -1,6 +1,6 @@
 # Prefab Collider Structure
 * [colliders]
-  * [collision] - *set tag on object to MainTriggerCollider (tag 8)*
+  * [collision]
     * (Component: BoxCollider) *
   * [walkable] **
     * walkable_deck
