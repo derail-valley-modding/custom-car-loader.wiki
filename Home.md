@@ -6,6 +6,7 @@
     * [Damage Config](https://github.com/katycat5e/DVCustomCarLoader/wiki/Custom-Locomotive-Setup)
     * [Driving Animation](https://github.com/katycat5e/DVCustomCarLoader/wiki/Lighting,-Animations,-&-Effects#driving-animations)
     * [Smoke/Steam Emission Setup](https://github.com/katycat5e/DVCustomCarLoader/wiki/Lighting,-Animations,-&-Effects#smoke--steam-particles)
+    * [Cargo Model Setup](https://github.com/katycat5e/DVCustomCarLoader/wiki/Cargo)
   * [[coupler_rig_front]](https://github.com/katycat5e/DVCustomCarLoader/wiki/Couplers-&-Buffers)
   * [coupler_rig_rear]
   * [car plate anchor1]
