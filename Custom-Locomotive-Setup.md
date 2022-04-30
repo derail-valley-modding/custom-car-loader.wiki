@@ -15,14 +15,14 @@ When exporting a custom locomotive, ensure that the underlying/base type you've 
 | Max Speed | float | Top speed attainable through engine power | 120 | 120 | 120 |
 | Sand Capacity | float | Max sand reservoir fill | 200 | 200 | 1200 |
 | Sand Max Flow | float | Max kg/s to sanders | 5 | 5 | 40 |
-| Traction Torque Curve | AnimationCurve | Percent of max tractive effort available to drivers based on speed |
-| Traction Torque Multiplier | float | Maximum applied tractive effort - not the real physical value | 150,000 | 250,000 | 800,000 |
+| Traction Torque Multiplier | float | Maximum (starting) tractive effort (N) | 150,000 | 250,000 | 240,000 |
 | Prevent Wheelslip | bool | Whether to simulate infinite friction with track | false | false | false |
 | Friction Coefficient | float | Coefficient of friction between drivers and track | 0.25 | 0.25 | 0.25 |
 | Sand Coefficient | float | Friction multiplier at 100% sand application | 1.5 | 1.5 | 1.5 |
+| SlopeCoefficientMultiplier | float | Multiplier of track slope for adhesion calcs | 10 | 10 | 10 |
 | Wheelslip To Friction Modifier | AnimationCurve | % of max adhesion per % wheelslip |
 
-<!-- | Brake Power Curve | AnimationCurve | Force applied  | | SlopeCoefficientMultiplier | float |  | -->
+<!-- | Brake Power Curve | AnimationCurve | Force applied  |  -->
 
 ### Diesel Loco Params (SimParamsDiesel)
 | Property | Type | Notes | DE2 Default | DE6 Default |
@@ -30,6 +30,7 @@ When exporting a custom locomotive, ensure that the underlying/base type you've 
 | Use Big Diesel Audio | bool | Whether to use DE6 sounds instead of DE2 | false | true |
 | Throttle Up Rate | float | RPM increase rate | 2 | 2 |
 | Throttle Down Rate | float | RPM decrease rate | 2 | 2 |
+| Traction Torque Curve | AnimationCurve | Percent of max tractive effort available to drivers based on speed |
 | Cold Engine Power Factor | float | Power multiplier when below Max Power Temp | 0.8 | 0.8 |
 | Passive Temp Loss | float | Engine cooling per second | -4 | -5.5 |
 | Has Forward Radiator | bool | Whether engine gains cooling from forward motion | true | false |
@@ -62,6 +63,7 @@ When exporting a custom locomotive, ensure that the underlying/base type you've 
 | Vaporization Rate | float | Temperature to steam generation factor | 0.17 |
 | Safety Valve Pressure | float | Safety valve release pressure | 20 |
 | Injector Max Flow LPS | float | Maximum boiler water injection rate | 3,000 |
+| Steam Pipe Multiplier | float | Flow rate of steam to the cylinders at max power | 20 |
 | Fuel Type | enum | Whether engine uses coal or oil (oil not fully tested) | Coal |
 | Is Tank Loco | bool | Whether engine uses a tender or internal tanks | false |
 | Bunker Water Capacity | float | (Tank loco) Internal water capacity | 0 |
