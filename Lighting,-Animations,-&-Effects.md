@@ -8,6 +8,9 @@ The SmokeEmissionSetup component allows you to add an exhaust pipe location to y
 ## Steam Engine Particles
 The SteamEmissionSetup component allows you to smokestack and cylinder particle locations for a steam engine. Each transform property controls the start location of the associated particle type.
 
+# Wheel Sparks
+Wheel sparks are added using the Wheel Spark Setup component - this script takes a list of transforms where sparks will be produced when slipping. Since axles are symmetric left to right, you only need to provide transforms centered on the X axis, at the Z location of each driving axle. The Y location should be 0, level with the rail surface.
+
 # Driving Animations
 The DrivingAnimation component is intended primarily for controlling the driving wheels of a locomotive. There are two modes of operation that can be used with this script, transform rotation and animation clip control. The speed of both modes is controlled by the locomotive speed, with the RPMs increasing to (MaxWheelslipMultiplier * wheelslipAmount) times the base speed when the engine torque exceeds the friction force. The speed of rotation is calculated using the wheel radius property for each transform or animation clip, so it is important to match the radius of your wheel meshes as closely as possible. If you want to invert the direction of rotation/animation, supply a negative wheel radius. When using the transform rotation mode, you also specify an axis of rotation - this will almost always be XAxis (perpendicular to the forward vector of the engine). In order to assign transforms or animators you'll need to adjust the size of the arrays as needed; the axes, start offset, and radii arrays are set up to automatically follow the size of the transform and animator arrays.
 
