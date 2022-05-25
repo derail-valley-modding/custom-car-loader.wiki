@@ -2,10 +2,12 @@
 The Controllable Light Setup script allows the adjustment of a Light component based on a loco controller value (see [Controls & Indicators](https://github.com/katycat5e/DVCustomCarLoader/wiki/Car-Interiors-&-Cab-Controls#controls--indicators) for bindings). The light levels are emitted by the loco controller. The Headlights value is directly controlled by the switch, with Lights Forward and Reverse dependent on both the switch state and reverser position. Both the headlight and cab light levels are also dependent on the power level of the locomotive, in turn controlled by the master fuse in diesel engines and dynamo (needs boiler pressure) in steam engines.
 
 # Smoke & Steam Particles
-## Diesel Smoke
+**Diesel Smoke:**
+
 The SmokeEmissionSetup component allows you to add an exhaust pipe location to your diesel engine. This component **must** be placed on the prefab root so that it can find the loco controller properly, but the Emission Location can be any child transform. The "Use Big Diesel Particles" checkbox controls whether the smoke emitted will be of the DE2 or DE6 variety.
 
-## Steam Engine Particles
+**Steam Engine Particles:**
+
 The SteamEmissionSetup component allows you to smokestack and cylinder particle locations for a steam engine. Each transform property controls the start location of the associated particle type.
 
 # Wheel Sparks
