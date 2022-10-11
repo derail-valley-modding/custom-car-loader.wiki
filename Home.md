@@ -15,7 +15,7 @@
   * BogieF
   * BogieR
   * [interior LOD] *
-  * [[cab]](https://github.com/katycat5e/DVCustomCarLoader/wiki/Interiors,-Cab-Controls,-&-Indicators#cab-teleportation)
+  * [[cab]](https://github.com/katycat5e/DVCustomCarLoader/wiki/Locomotive-Cabs,-Controls,-&-Indicators)
 
 
 \* [interior LOD] is an optional transform that holds a placeholder for your car interior. The interior LOD is hidden (replaced by the actual interior) when the player boards the car or engine.
