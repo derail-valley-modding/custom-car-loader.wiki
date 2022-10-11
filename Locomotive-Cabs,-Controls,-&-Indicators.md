@@ -1,11 +1,10 @@
-# Interior Prefabs
-
-Cab interiors are handled as a separate object from the main locomotive body. When constructing a cab, keep in mind that the cab prefabs are always instantiated at the (0,0,0) position relative to the main train car's transform. Since most cabs will need an offset, it is recommended to create an empty parent object at the origin, then add children offset to the correct position. Once your interior is complete, make sure it is a prefab by dragging it into the Assets tab (it should turn blue) and then set this new prefab as the Interior on the main TrainCarSetup script (in the main car prefab).
-
 # Cab Teleportation & Audio Dampening
 The "teleport to cab" functionality when hovering over a loco is controlled by a special transform on the **exterior** prefab. This transform must be a child of the root of the prefab named "[cab]". The location of this transform is the position and rotation that the player will be moved to when teleporting inside. You must have at least one collider component as a child of the [cab], the teleport prompt appears when pointing at this collider.  The collider must also have the "Is Trigger" flag set! Finally, any mesh renderers you add to children of [cab] will be visible when hovering and invisible otherwise - this is how the blue window effect is created. You can add multiple cabs, but the name of each must start with "[cab]". You can add a number at the end of the name in order to uniquely identify each cab region. When adding door and windows (see Custom Controls section below), you can associate each opening with a certain cab number so that moving the door or window will properly let in sound from outside. You can also disable the audio dampening feature if your locomotive has an open-air cab by changing the "Muffle Interior Audio" checkbox on the car setup script.
 
 ![Cab Teleport Setup](https://foxden.cc/static/derail_valley/CCL/cab_teleport_setup.png)
+
+# Interior Prefabs
+Cab interiors are handled as a separate object from the main locomotive body. When constructing a cab, keep in mind that the cab prefabs are always instantiated at the (0,0,0) position relative to the main train car's transform. Since most cabs will need an offset, it is recommended to create an empty parent object at the origin, then add children offset to the correct position. Once your interior is complete, make sure it is a prefab by dragging it into the Assets tab (it should turn blue) and then set this new prefab as the Interior on the main TrainCarSetup script (in the main car prefab).
 
 # Controls & Indicators
 The various game scripts referenced below can be found inside CCL_GameScripts.dll, within the Assets/DVCustomCarLoader/Scripts/ folder. These scripts will also appear in the Add New Component > Scripts > CCL_GameScripts menu when editing a GameObject.
