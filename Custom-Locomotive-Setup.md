@@ -72,4 +72,6 @@ When exporting a custom locomotive, ensure that the underlying/base type you've 
 
 # Audio
 
-Diesel-electric type engines will use Shunter audio by default; this can be changed to the DE6 audio by checking "Use Big Diesel Audio" on the SimParamsDiesel script.
+When a car has a sim params script on it, the appropriate audio clips will be automatically added. Diesel-electric type engines will use Shunter audio by default; this can be changed to the DE6 audio by checking "Use Big Diesel Audio" on the SimParamsDiesel script.
+
+To reposition the locations where certain clips are played, you can add a DieselAudioConfig or SteamAudioConfig script to your car root (These are under the CCL_GameScripts.Effects category).
