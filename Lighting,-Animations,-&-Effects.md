@@ -1,6 +1,6 @@
 # Cargo leaks
 
-Certain cargo can automatically leak fluid when a car is damaged. To add such a funcionality, just add an emty GameObject to your car named `LeakPositionsTanker`, with any number of child objects for each leak's position. Fluid will exit the hole along the positive `X` axis of your object, so rotate it accordingly.
+Certain cargo can automatically leak fluid when a car is damaged. To add such a funcionality, just add an empty GameObject to your car named `LeakPositionsTanker`, with any number of child objects for each leak's position. Fluid will exit the hole along the positive `X` axis of your object, so rotate it accordingly.
 
 <details>
 <summary>Example leak position</summary>
