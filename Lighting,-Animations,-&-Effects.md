@@ -1,3 +1,18 @@
+# Cargo leaks
+
+Certain cargo can automatically leak fluid when a car is damaged. To add such a funcionality, just add an emty GameObject to your car named `LeakPositionsTanker`, with any number of child objects for each leak's position. Fluid will exit the hole along the positive `X` axis of your object, so rotate it accordingly.
+
+<details>
+<summary>Example leak position</summary>
+
+![image](https://github.com/derail-valley-modding/custom-car-loader/assets/9304724/6031c7fa-f6ee-4ac8-ace1-c3aa91ae6a95)
+
+</details>
+
+***
+<details>
+<summary>Pre Simulator update information</summary>
+
 # Light Components
 The Controllable Light Setup script allows the adjustment of a Light component based on a loco controller value (see [Controls & Indicators](https://github.com/katycat5e/DVCustomCarLoader/wiki/Car-Interiors-&-Cab-Controls#controls--indicators) for bindings). The Controllable Light component takes a reference to one or more Light components, and each of these scripts can be placed anywhere in the car heirarchy. The light levels are emitted by the loco controller. The Headlights value is directly controlled by the switch, with Lights Forward and Reverse dependent on both the switch state and reverser position. Both the headlight and cab light levels are also dependent on the power level of the locomotive, in turn controlled by the master fuse in diesel engines and dynamo (needs boiler pressure) in steam engines.
 
@@ -9,9 +24,6 @@ The SmokeEmissionSetup component allows you to add an exhaust pipe location to y
 **Steam Engine Particles:**
 
 The SteamEmissionSetup component allows you to smokestack and cylinder particle locations for a steam engine. Each transform property controls the start location of the associated particle type.
-
-# Wheel Sparks
-Wheel sparks are added using the Wheel Spark Setup component - this script takes a list of transforms where sparks will be produced when slipping. Since axles are symmetric left to right, you only need to provide transforms centered on the X axis, at the Z location of each driving axle. The Y location should be 0, level with the rail surface. Wheel sparks are only used on locomotives.
 
 # Driving Animations
 The DrivingAnimation component is intended primarily for controlling the driving wheels of a locomotive. There are two modes of operation that can be used with this script, transform rotation and animation clip control. The speed of both modes is controlled by the locomotive speed, with the RPMs increasing to (MaxWheelslipMultiplier * wheelslipAmount) times the base speed when the engine torque exceeds the friction force. The speed of rotation is calculated using the wheel radius property for each transform or animation clip, so it is important to match the radius of your wheel meshes as closely as possible. If you want to invert the direction of rotation/animation, supply a negative wheel radius. When using the transform rotation mode, you also specify an axis of rotation - this will almost always be XAxis (perpendicular to the forward vector of the engine). In order to assign transforms or animators you'll need to adjust the size of the arrays as needed; the axes, start offset, and radii arrays are set up to automatically follow the size of the transform and animator arrays.
@@ -34,3 +46,5 @@ Return to the scene view and drag the Animation Controller asset from the folder
 
 # Generic Bound Animations
 1.5.1 adds a new component that allows control of an animation according to any cab input or indicator value - BoundAnimationSetup. This component takes  a reference to an animator and a list of cab input types and/or indicator events to subscribe to. See the driving animation instructions for how to start setting up an animation, but in place of a SpeedMultiplier and Reverser parameter, you can add float parameters for each of the bindings that you've set. The parameters names are the same as shown in the type lists, case sensitive, but with any spaces removed. For example, the input type "Train Brake" would be connected to the float parameter "TrainBrake". Be aware that while cab input values are in the range of (-1 to 1) or (0 to 1), event/indicator bindings can have a larger range depending on the specific value being watched.
+
+</details>
