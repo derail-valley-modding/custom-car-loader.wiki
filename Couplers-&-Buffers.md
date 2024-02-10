@@ -3,10 +3,50 @@ Dummy coupler/buffer rigs are provided in the car template. These must stay at X
 
 The coupler rigs *must* be part of your car prefab and *must* have the names [coupler_rig_front] and [coupler_rig_rear]. As usual, the "front" side of the model is in the +Z direction.
 
+<details>
+<summary>Vanilla buffer models</summary>
+
+* Buffer02
+  * Boxcar
+* Buffer03
+  * Stock
+  * DE2
+  * DH4
+  * DM3
+* Buffer04
+  * Gondola
+  * S060
+* Buffer05
+  * DE6
+  * DE6 Slug
+  * Microshunter
+* Buffer06
+  * Boxcar Military
+  * Refrigerator
+* Buffer07
+  * Caboose
+  * Tank
+  * Short Tank
+* Buffer08
+  * Passenger
+* Buffer09
+  * Autorack
+  * Flatbed
+  * Flatbed Military
+  * Flatbed Stakes
+  * Hopper
+  * Nuclear Flask
+* S282A
+  * S282A (only front side)
+* S282B
+  * S282B (only rear side)
+
+</details>
+
 ![Coupler Rig Alignment](https://foxden.cc/static/derail_valley/CCL/coupler_rig.png)
 
 # Custom Buffer Models
-The models of the buffer pads (the spring-loaded mushroom-shaped plates) are replaceable by the modder. These objects are the Buffer_FL, Buffer_RR etc. transforms under [coupler_rig_front] and [coupler_rig_rear]. The meshes on these can be replaced with your own, but make sure to keep the original names (and check that there are no trailing spaces) as the CCL loader expects to find the buffers by name. Finally, make sure to check the "Use Custom Buffers" checkbox on the TrainCarSetup script to tell CCL to use your new meshes.
+The models of the buffer pads (the spring-loaded mushroom-shaped plates) are replaceable by the modder. These objects are the Buffer_FL, Buffer_RR etc. transforms under [coupler_rig_front] and [coupler_rig_rear]. The meshes on these can be replaced with your own, but make sure to keep the original names (and check that there are no trailing spaces) as the CCL loader expects to find the buffers by name. Don't forget to set the buffer dropdown to "Custom".
 
 ![Buffer Plate Objects](https://foxden.cc/static/derail_valley/CCL/buffer_plate.png)
 
