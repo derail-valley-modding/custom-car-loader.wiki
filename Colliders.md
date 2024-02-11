@@ -52,3 +52,6 @@ These consist of two CapsuleCollider components on the [colliders].[bogies] tran
 
 ![image](https://github.com/derail-valley-modding/custom-car-loader/assets/9304724/87758a89-1538-434a-ad33-a65b34b1f848)
 </details>
+
+> [!TIP]
+> Press the `Align Bogie Colliders` button on your livery to automatically align the colliders to the outermost axles. If you are using vanilla bogies, they may look odd but will match the bogies ingame.
