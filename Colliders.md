@@ -35,7 +35,9 @@ To mimic vanilla behaviour, it is possible to add the component `TeleportArcPass
 ![image](https://github.com/derail-valley-modding/custom-car-loader/assets/9304724/3e8b06ff-6a32-4eb8-b49a-0b179317dbef)
 
 This is the collider of the car with items, used while holding, placing or dropping them. It's even tighter fitting than the [walkable] colliders.
-This is **OPTIONAL**. If you do not want to create this set of colliders, do not include the GameObject and CCL will automatically copy the [walkable] colliders and use them instead.
+
+> [!NOTE]
+> This is **OPTIONAL**. If you do not want to create this set of colliders, do not include the GameObject and CCL will automatically copy the [walkable] colliders for this purpose.
 
 ## [camera dampening]
 ![image](https://github.com/derail-valley-modding/custom-car-loader/assets/9304724/5d0e78e9-aa08-4d30-a21f-37a388361ec2)
