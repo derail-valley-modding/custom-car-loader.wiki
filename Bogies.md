@@ -1,8 +1,8 @@
 A car in Derail Valley must always have 2 bogies.
 
-If you do not want to use custom bogies, all you need to do is position them in the correct locations. The base transforms BogieF and BogieR ***must*** stay at `y = 0` but can be moved along the Z axis. Keep the names BogieF and BogieR so they can be properly replaced in-game.
+If you do not want to use custom bogies, all you need to do is position them in the correct locations.
 
-If you do want to use your own custom bogies, you must check the boxes for custom bogies in the car livery, and follow the structure and instructions outlined in the rest of this page.
+If you do want to use your own custom bogies, select the `Custom` option in the car livery, and follow the structure and instructions outlined in the rest of this page. 
 
 ## Example custom bogie object structure:
 
@@ -25,6 +25,12 @@ The top transform must be named BogieF or BogieR. The single child must be named
 ![image](https://github.com/derail-valley-modding/custom-car-loader/assets/9304724/c08d9d43-0160-4830-a44d-4a10444e562a)
 </details>
 
+> [!IMPORTANT]
+> The base transforms BogieF and BogieR ***must*** stay at `y = 0` but can be moved along the Z axis.
+
+> [!IMPORTANT]
+> Keep the names BogieF and BogieR so they can be properly replaced in-game.
+
 ## [axle]
 
 Your bogie can have any number of axles. They must all have the name `[axle]` to be detected properly.
@@ -36,13 +42,14 @@ This GameObject should have the mesh for the brake pads. If you want/need to hav
 
 ## Brake glows
 
-Please make sure the material assigned to all brake pads has the Emissive property set to true.
-
-![image](https://github.com/derail-valley-modding/custom-car-loader/assets/9304724/447460c5-1f41-4796-bd51-d1ee1966db3d)
-
 Following the bogie structure from above, brake glows are automatically setup. However, that may not be enough on certain occasions. For those situations, you can add the `ExtraBrakeRenderers` component to the root of the prefab, and assign any number of mesh renderers you also want to glow to it.
 
 If you want to make the brake pads glow with custom colours, you can assign the `CustomBrakeGlow` component to the root of the prefab too. The gradient should start at black with 0 intensity to correctly display.
+
+> [!IMPORTANT]
+> Please make sure the material assigned to all brake pads has the `Emission` property set to true.
+> 
+> ![image](https://github.com/derail-valley-modding/custom-car-loader/assets/9304724/447460c5-1f41-4796-bd51-d1ee1966db3d)
 
 ## Bogie Colliders
 
