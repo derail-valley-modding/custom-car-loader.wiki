@@ -1,3 +1,12 @@
+# Before you start
+
+With the update to Simulator, CCL is now more complex and powerful than ever. If you are not familiar with Unity concepts, you are strongly encouraged to watch tutorials on how the Unity Editor works.
+
+* [Explore the Unity Editor](https://learn.unity.com/tutorial/explore-the-unity-editor-1)
+* [Manual: Unity's interface](https://docs.unity3d.com/Manual/UsingTheEditor.html)
+* [Manual: GameObjects](https://docs.unity3d.com/Manual/GameObjects.html)
+* [Manual: Prefabs](https://docs.unity3d.com/Manual/Prefabs.html)
+
 # Car Structure Overview
 * car_template
   * *Components:*
