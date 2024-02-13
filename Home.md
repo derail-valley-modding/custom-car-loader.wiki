@@ -13,7 +13,10 @@ The car template and exporter Unity package is available in a zip file under rel
 
 The following steps assume that you've installed the Unity Editor and have created a new project.
 
-> [!NOTE]
+> [!IMPORTANT]
+> Make sure your Unity version is 2019.4.40!
+
+> [!CAUTION]
 > Having your mesh or materials named the same as the car prefab can cause a conflict when loading the car into the game. Make sure to use different names for your assets and prefab!
 
 ## Project setup
@@ -54,9 +57,17 @@ You should now have a folder called "CarCreator" under your project Assets, and 
 
 4. Create a new folder inside of the Mods folder to hold your new car. (You can reuse the same folder if this is not the first time exporting; be careful to not accidentally clear the previous contents if you don't want that!). Make sure you select or open the folder for your car and that the name is displayed in the bottom of the selection dialog.
 
+> [!CAUTION]
+> Make sure you are exporting to the correct folder!
+
 ![Select Folder](https://foxden.cc/static/images/thumbnails/articles/aXxdGEdYYnrAw2B5qRtWdR/9PV8DYL5gorpmdsjFSGyvQ/2023-08-09_16-40-59_tutorial_select_folder.png)
 
 The export process might take a minute or so to complete. Once your car is finished exporting though, it is ready to use inside of Derail Valley! It can be spawned using the car spawner mode of the comms remote - make sure it is enabled in the ESC menu settings.
+
+> [!TIP]
+> You can export multiple cars into subfolders to ship them as a single mod.
+>
+> ![image](https://github.com/derail-valley-modding/custom-car-loader/assets/9304724/9852142d-dfe8-4fec-9e39-1f949b96341a)
 
 # Car Structure Overview
 * car_template
