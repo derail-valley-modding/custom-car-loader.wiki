@@ -2,7 +2,24 @@ A car in Derail Valley must always have 2 bogies.
 
 If you do not want to use custom bogies, all you need to do is position them in the correct locations.
 
-If you do want to use your own custom bogies, select the `Custom` option in the car livery, and follow the structure and instructions outlined in the rest of this page. 
+If you do want to use your own custom bogies, select the `Custom` option in the car livery, and follow the structure and instructions outlined in the rest of this page.
+
+<details>
+<summary>Default wheel sizes</summary>
+
+* Default: 0.459m
+* DE2: 0.5025m
+* DE6: 0.5335m
+* DH4: 0.535m
+* DM3: 0.536m
+* S060: 0.712m
+* S282: 0.712m
+* Handcar: 0.290m
+* Microshunter: 0.325m
+</details>
+
+> [!NOTE]
+> If you're using vanilla bogies other than the default, don't forget to adjust the wheel size or the rotation will look wrong.
 
 ## Example custom bogie object structure:
 
