@@ -67,7 +67,7 @@ The export process might take a minute or so to complete. Once your car is finis
 > [!TIP]
 > You can export multiple cars into subfolders to ship them as a single mod.
 >
-> ![image](https://github.com/derail-valley-modding/custom-car-loader/assets/9304724/9852142d-dfe8-4fec-9e39-1f949b96341a)
+> ![image](https://github.com/derail-valley-modding/custom-car-loader/assets/9304724/8def0c6f-ac33-4f20-97e6-a6265afe2d36)
 
 # Car Structure Overview
 * car_template
