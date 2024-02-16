@@ -4,9 +4,12 @@ All CCL cars are available in the comms radio for spawning. The ability to do th
 
 If your car has any cargo defined, it will automatically be used in jobs. This applies to *any* car type (normal cars, locomotives, etc).
 
-# Locomotive spawning
+> [!NOTE]
+> When using custom cargo, be sure that cargo is also installed for it to spawn in jobs with custom cargo. It will still work as normal for everything else.
 
-You can add locomotives to vanilla spawning tracks. Just add a spawn group and select which track the locomotive can spawn. You can also provide more livery IDs for other vehicles to spawn coupled to it (for example, a tender).
+# Locomotives
+
+You can add locomotives to vanilla spawning tracks. Just add a spawn group and select which track the locomotive can spawn. You can also provide more livery IDs for other vehicles to spawn coupled to it (for example, a tender, or a multiple-unit).
 
 > [!NOTE]
 > Extra liveries will always spawn in order, and can't be rotated.
