@@ -34,3 +34,6 @@ Length of tracks at each station:
 
 > [!WARNING]
 > Exceeding track length will result in a failure to spawn the consist.
+
+> [!WARNING]
+> Turntable length is 24m, so ensure your consist can actually leave spawn tracks using them.
