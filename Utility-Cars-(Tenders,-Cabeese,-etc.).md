@@ -1,5 +1,0 @@
-# Tender Setup
-To create a tender, in place of a SimParams script, add a TenderSetup script to the root of your car (next to the TrainCarSetup). You can then configure the fuel (kg) and water (L) capacity.
-
-# Caboose/Brake Car Setup
-To create a caboose or brake car, first add a BrakeCarSetup script to the root of your car (next to the TrainCarSetup). This will register your car as a caboose in the game, allowing it to show up on the map and enable fast travel. If you want the car to extend the remote controller range, check the "Has Remote Range Extender" box. For the more advanced interior features, you will need to create an interior object and add a BrakeCarInteriorSetup script to its root. This script allows you to optionally set the locations of a career manager terminal, remote controller charging pad, and remote controller extender antenna (this is visual only, use the flag on the main setup script to control its functionality). When a spawn location for one of these is specified, a yellow ghost object will be shown in the editor to aid you with placement.
