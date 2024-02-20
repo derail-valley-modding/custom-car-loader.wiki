@@ -90,7 +90,7 @@ Derail Valley tracks use standard gauge (1435mm). You can use mods to change it,
 
 Depending where you are on the map, the amount of space you have for a wagon changes, however there are still good limits to follow if you wish your custom cars to be compatible with most of the map. Below is a diagram with safe measurements.
 
-![image](https://github.com/derail-valley-modding/custom-car-loader/assets/9304724/a7de429d-ba6a-4077-a438-a3fec5fda133)
+![Loading Gauge](https://github.com/derail-valley-modding/custom-car-loader/assets/9304724/5c1d8be8-90c1-42f5-9f15-7d0ca9d4aeeb)
 
 A car that is at most 3.7m wide and 5m tall will fit everywhere in the valley (except Sawmill, which has a height limit of 4.5m on one of its yards but that will be raised in the future).
 
@@ -98,7 +98,7 @@ Catenary will be at a height of 6m, so you should still strive to be below that 
 
 Tunnels have a height at the centre of 7m, however they are oval in shape. You should completely avoid the red area.
 
-For width, passenger platforms are at a distance of 3.7m from eachother (and a height of 1m). Above that value, you can exceed the width for up to 4.3m, at which point trackside objects (like yard lamps) will block your way.
+For width, passenger platforms are at a distance of 3.7m from eachother (and a height of 1m). Above that value, you can exceed the width for up to 4.1m, at which point trackside objects (like yard lamps) will block your way.
 
 > [!TIP]
 > Most vanilla rolling stock has a max height of 4m and max width of 3.2m.
