@@ -1,7 +1,35 @@
-By default, Unity only packages assets for non-VR mode. In order for your car to display properly in VR headsets, you must enable extra settings in your car creation project. Fauxnik was kind enough to provide a tutorial on how to activate these settings:
+After the [initial project setup](https://github.com/derail-valley-modding/custom-car-loader/wiki#project-setup), you custom car is setup for VR. If using the provided handbrake and brake release prefabs, those will also be set up automatically to be able to be grabbed in VR.
 
-![Project Settings Menu](https://foxden.cc/static/derail_valley/CCL/vr_project_settings.jpg)
+For other types of controls, the setup is still simple, but requires some attention.
 
-In the project settings, open the Player tab. Expand the XR settings group and make sure that "Virtual Reality Supported" is checked and that the SDKs you want to support are added to the list (you should include OpenVR and Oculus - use the + button to add another SDK). Set the rendering mode to Single Pass.
+> [!NOTE]
+> Derail Valley has always been a VR game, so please consider those players even if you yourself do not use VR.
 
-![Enable VR Support](https://foxden.cc/static/derail_valley/CCL/vr_enable_render.jpg)
+## VR components
+
+### ToggleSwitchProxy
+
+This control does not need additional setup to work in VR. It can be combined with `SpeedZoneControlTouchBehaviourProxy` for a greater layer of interactivity.
+
+### Hand Snappers
+
+Most controls only require one of these components to work in VR.
+
+* **LineHandSnapperProxy** – Used objects with a handle that can be grabbed (i.e. independent and train brakes, reversers, headlight controls).
+* **CircleHandSnapperProxy** – Used for circular objects (i.e. handbrakes, the S282's cutoff, wheel throttles).
+* **PointHandSnapperProxy** – Used for small objects that can be grabbed from multiple sides (i.e. DE2's horn).
+* **ValveHandSnapperProxy** – Used for valves.
+
+A gizmo will be drawn for all controls. Adjust the control to best match the shape of your object.
+
+### SpeedZoneControlTouchBehaviourProxy
+
+This component allows switches to be toggled by passing your hand over them, without grabbing anything.
+
+### DoorClosedVRTouchDisabledProxy
+
+This component helps preventing controls from being interacted with when another control is in closed position (i.e. the breakers door on the DH4 or DE6).
+
+## Hand poses
+
+Controls also have a dropdown on them named **Hand Poses Override**. This can change the hand pose to better match how the control should be grabbed (i.e. Valve for valves, Pinch for small objects).
