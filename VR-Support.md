@@ -28,7 +28,9 @@ This component allows switches to be toggled by passing your hand over them, wit
 
 ### DoorClosedVRTouchDisabledProxy
 
-This component helps preventing controls from being interacted with when another control is in closed position (i.e. the breakers door on the DH4 or DE6).
+This component helps preventing controls from being interacted with when another control is in closed position (i.e. the breakers door on the DH4 or DE6). You add this component to the controls you want the door (or other object) to block, *not* to the door itself.
+
+The script will compare with the normalised output of the door's control, with 1 being at maximum and 0 at minimum.
 
 ## Hand poses
 
