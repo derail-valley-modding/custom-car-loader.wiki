@@ -18,6 +18,26 @@ If you do want to use your own custom bogies, select the `Custom` option in the 
 * Microshunter: 0.325m
 </details>
 
+<details>
+<summary>Default bogie models</summary>
+
+The small rectangle indicates the pivot of the bogie only, it is not part of the model.
+
+| Default | DH4 | DE6 |
+| :-----: | :-: | :-: |
+| ![image](https://github.com/derail-valley-modding/custom-car-loader/assets/9304724/420e1061-e95c-4b33-b015-43d3f5401957) | ![image](https://github.com/derail-valley-modding/custom-car-loader/assets/9304724/cf5a56c3-d025-4603-9c1b-309ffa7b9d20) | ![image](https://github.com/derail-valley-modding/custom-car-loader/assets/9304724/d5d5a706-1937-4108-a853-e14cffcafe38) |
+
+| DE2 | Handcar Front | Handcar Rear |
+| :-: | :-----------: | :----------: |
+| ![image](https://github.com/derail-valley-modding/custom-car-loader/assets/9304724/008cea27-242f-4ac7-91cf-2a9d457f0dba) | ![image](https://github.com/derail-valley-modding/custom-car-loader/assets/9304724/91d68eea-0357-48a8-9f58-eef86e9a113c) | - |
+
+| S282 Front | S282 Rear | Microshunter |
+| :--------: | :-------: | :----------: |
+| ![image](https://github.com/derail-valley-modding/custom-car-loader/assets/9304724/9f54c4f1-878f-4108-b59a-7a11b3bdc332) | ![image](https://github.com/derail-valley-modding/custom-car-loader/assets/9304724/63f7550b-c96d-446b-b175-18b94ce3c6f6) | ![image](https://github.com/derail-valley-modding/custom-car-loader/assets/9304724/8df1bd8e-6d36-497b-a113-8de669dd23be) |
+
+The S282's bogies are very offset from the centre and include extra, invisible axles. You are encouraged to not use them.
+</details>
+
 > [!NOTE]
 > If you're using vanilla bogies other than the default, don't forget to adjust the wheel size or the rotation will look wrong.
 
