@@ -8,6 +8,7 @@ The available grabbers are:
 * Mesh Grabber Filter
 * Shader Grabber
 * Sound Grabber
+* Sound Grabber Source
 
 To use them, just add one of the grabber components to a GameObject.
 
