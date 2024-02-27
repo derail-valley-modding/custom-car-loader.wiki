@@ -98,8 +98,20 @@ All cars in Derail Valley can produce wheel sparks (for example, braking too har
 
 Now, you can add GameObjects to any place where you want wheel sparks, not just on the bogies. This can be used to add sparks for wheels on the locomotive frame itself like the S282, S060 or DM3. If you click `Auto Setup` in the component, CCL will find all axles in your bogies and add contact points for the sparks automatically.
 
+## Powered wheels
+
+To have powered wheels you should include the `PoweredWheelsManagerProxy` component in your prefab. In this component, you should link the axle transforms of your wheels, visible or invisible (if they're animation driven as outlined below).
+
+Those transforms will in turn need a `PoweredWheelsProxy` component.
+
+> [!IMPORTANT]
+> To have powered wheels you need a simulation on your car.
+
+> [!IMPORTANT]
+> Get Wheels From Default Bogies will only work on default bogies that are powered.
+
 ## Other types of wheels
 
-If you want to use wheels that are not part of bogies, please follow the instructions on the custom wheels page.
+If you want to use wheels that are not part of bogies, please follow the instructions [in this page](https://github.com/derail-valley-modding/custom-car-loader/wiki/Lighting,-Animations,-&-Effects#wheels).
 
 Even if they are not part of the bogies themselves, you should still have an empty [axle] GameObject at their position, for a more accurate physics simulation. As an example, the DM3 has 2 invisible bogies, with 2 axles matching the wheel positions in the front bogie, and another axle in the rear bogie.
