@@ -33,9 +33,9 @@ You can then click the option and it will automatically type the whole thing for
 > [!CAUTION]
 > An error will be displayed if the name does not exactly match a value. CCL will not let you export a car if this happens.
 
-## Material Grabber Renderer and Mesh Grabber Filter
+## Material Grabber Renderer, Mesh Grabber Filter and Sound Grabber Source
 
-Unfortunately, base Unity components work in a different way behind the scenes, and thus cannot be accessed in the same way. To go around it, these components exist. Material Grabber Renderer allows you to assign materials directly to one or more Mesh Renderers at once (for example, multiple LODs of the same model), while Mesh Grabber Filter allows you to assing a mesh directly to a single Mesh Filter.
+Unfortunately, base Unity components work in a different way behind the scenes, and thus cannot be accessed in the same way. To go around it, these components exist. Material Grabber Renderer allows you to assign materials directly to one or more Mesh Renderers at once (for example, multiple LODs of the same model), while Mesh Grabber Filter and Sound Grabber Source allows you to assing a mesh/audio clip directly to a single Mesh Filter/Audio Source.
 
 ## Shader Grabber
 
