@@ -13,6 +13,11 @@ The colliders for a custom car follow the following structure:
     * (Component: CapsuleCollider)
     * (Component: CapsuleCollider)
 
+> [!IMPORTANT]
+> Both `[colliders]` and `[collision]` **MUST** be at the origin, with no rotation and no scale applied.
+> 
+> ![image](https://github.com/derail-valley-modding/custom-car-loader/assets/9304724/7b3815fd-9c38-4e0b-afff-6a346e584ad1)
+
 ## [collision]
 ![image](https://github.com/derail-valley-modding/custom-car-loader/assets/9304724/2e9c5f2c-34c7-4a9a-8dc8-8ffdf260e22c)
 
