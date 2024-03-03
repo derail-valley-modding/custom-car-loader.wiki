@@ -21,3 +21,34 @@ CCL cars accept any custom cargo type added with the [Custom Cargo](https://www.
 
 > [!TIP]
 > You can include custom cargo even if you do not have the mod for it. CCL will simply skip it when loading your car.
+
+# Cargo Tools
+
+To help with cargo setup, CCL provides some tools. You can access them through the CCL tab in the menu bar.
+
+You can drag and drop a cartype into the first option of the tools to start, or select a cartype and click `Get Selected`.
+
+## Set Cargo
+
+In this option, you can pick all cargo transported by a certain car type in the game and automatically assign it to your car.
+
+* Add to existing cargo – adds the cargo types to your existing cargo setup.
+* Overwrite existing cargo – replaces the cargo setup with the cargo types shown.
+* Clear cargo – erases the current cargo setup.
+* Add containers – adds all container type cargo to the existing setup (some food, chemicals, clothing, electronics, furniture, tooling and empty containers).
+
+## Set Prefabs
+
+This option allows you to automatically assign prefabs to the cargo setup of the car. You must specify the path to the folder containing the prefabs, and it will include **ALL** prefabs in that folder **AND** any subfolders.
+
+The prefabs are compared by name. If the cargo contains the name of the cargo ID, it is counted. The exception to this are containers, which only compare the brand. As such:
+
+| Prefab name | Cargo name(s) |
+| :---------: | :--------: |
+| Cargo_Tractors | Tractors |
+| Prefab_Obco | ClothingObco, EmptyObco |
+| Steel | - |
+| SteelBillets | SteelBillets |
+
+* Auto assign prefabs – adds the prefabs. If `Add to empty only` is checked, it will only add prefabs to cargo types that have no models yet.
+* Clear all models – empties all models assigned to cargo.
