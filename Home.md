@@ -105,3 +105,9 @@ For width, 3.7m covers most track, including entering service sheds.
 
 > [!WARNING]
 > Custom car overhang can reduce the maximum width allowed in curves. This overhang increases the longer your custom car is.
+
+# Icon
+
+The car's icon must follow some specific sizes to fit. Below is a template with the correct dimensions, with wheels in place to match the standard length of a car.
+
+![image](https://github.com/derail-valley-modding/custom-car-loader/assets/9304724/43c8af06-2b4b-4c0a-ae86-b6fa54d784b1)
