@@ -73,6 +73,13 @@ Some examples:
 * **DM1P-150** – A non-hauling 1950s diesel-mechanical vehicle with one powered axle designed to carry passengers.
 * **WE2P-380A** – First unit of a barely-hauling 1980s multiple-unit electric vehicle designed to carry passengers.
 
+| Powertrain | Wheel Arrangement | Capacity | Dash | Load Rating | Production Decade | Unique Designation | Unit Designation |
+| :--------: | :---------------: | :------: | :--: | :---------: | :---------------: | :----------------: | :--------------: |
+| S  | 060 |   | - | 4 | 4 | 0 |   |
+| S  | 282 |   | - | 7 | 3 | 0 | B |
+| DM | 1   | P | - | 1 | 5 | 0 |   |
+| WE | 2   | P | - | 3 | 8 | 0 | A |
+
 # ID Plate
 
 Almost all rail vehicles have ID plates on the sides, displaying information about their type, unique ID number, body health and ID of their order assignment. If the vehicle is loaded, cargo type and its health are listed too. The values are updated in real time.
