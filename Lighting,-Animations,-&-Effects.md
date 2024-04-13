@@ -36,3 +36,41 @@ You will notice the Multiplier parameter. DV will look for a parameter names `Sp
 ![image](https://github.com/derail-valley-modding/custom-car-loader/assets/9304724/822b3aba-9220-4068-a7e6-6dcf182bc7d9)
 
 The `Start Time Offset` parameter controls exactly that. This allows you to use the same animation setup for both sides of a locomotive's valve gear, and offsetting by either `0.25` or `0.75` will rotate the 2nd set by 90 degrees.
+
+# Particles
+
+You can add particle systems to any car. For those systems to move properly, you should add the `WorldMoverParticleSimulationSpaceProxy` to them. Smaller systems should not need it.
+
+## Functional particles
+
+If you want more functionality, your car will also need a simulation.
+
+Add a child named `[particles]` to your car with a `ParticlesPortReadersControllerProxy`. The `Particle Port Readers` array allows you to control certain aspects of them. Here's an example of how to control the safety valve of a steam locomotive:
+
+![image](https://github.com/derail-valley-modding/custom-car-loader/assets/9304724/a821d679-4b78-42f0-9a89-f71de6ea31db)
+
+To control the colouring, you can use instead the `Particle Color Port Readers`.
+
+> [!NOTE]
+> Particle Port Readers will control all particle systems in the object and its children.
+
+> [!IMPORTANT]
+> Earlier elements in the array can disable some gameobjects, which will prevent others from accessing children.
+
+## Quick setup
+
+When you right click the root of your car's prefab, you can add a premade particle setup to your car. There's one for diesel and another one for steam locomotives.
+
+## Using vanilla particle systems
+
+If you do not want to make your own particles, you can use some of the base game's particle systems with the `CopyVanillaParticleSystem` component. Just pick the system you want from the dropdown.
+
+### Allow replacing
+
+You can use `Allow Replacing` to swap out the gameobject with this script with the actual instantiated gameobject with the particle system. This is needed for firebox particles, or to work around the disabled gameobjects issue outlined earlier.
+
+You should NOT use it if you need multiple particle systems under the same parent, and you're referencing the gameobject with those systems' parents already (for example, the safety valve outlined above, which has 3 separate particle systems).
+
+### Sorting fudge
+
+If you're using multiple systems of the same type in close proximity, Unity may have issues with their draw order, resulting in flickering. You can enable this to force a custom sorting fudge and push one system behind another. [Please read the documentation for more information.](https://docs.unity3d.com/ScriptReference/ParticleSystemRenderer-sortingFudge.html)
