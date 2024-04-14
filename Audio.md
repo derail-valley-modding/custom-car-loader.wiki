@@ -81,7 +81,7 @@ Controls the individual chuff clips.
 
 ## Using vanilla chuffs
 
-Because the chuffing setup is extremely complex, you can instead use the vanilla chuffing setup with this component. All you need to do is assing the ports and CCL will take care of the rest.
+Because the chuffing setup is extremely complex, you can instead use the vanilla chuffing setup with the component `CopyChuffSystem`. All you need to do is assing the ports and CCL will take care of the rest.
 
 > [!NOTE]
 > Currently, this only sounds correct with 2 cylinder locomotives.
