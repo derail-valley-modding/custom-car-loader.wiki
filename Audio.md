@@ -55,3 +55,33 @@ It is important to note the order in which you assing each cylinder's audio. The
 
 ## Chuffing
 
+The chuffing of a steam locomotive is extremely complex, and have their own dedicated components.
+
+### ChuffClipsSimReaderProxy
+
+The main component, it controls everything else.
+
+The individual chuffs correspond to the clips that play per chuff normally, for 3 different pressure levels. Each cylinder usually has 2 chuffs per revolution, so most locomotives will need 4 chuffs here.
+
+Water and ash chuffs are similar, but use audio clips directly.
+
+Finally, the chuff loops correspond to chuffing loop audio, instead of a single chuff sound, to handle high frequency chuff outputs.
+
+### OrderedChuffClips
+
+A simple container for chuff variations in the individual chuff clips.
+
+### ChuffLoop
+
+Controls the volume of the chuffing loop from the chuff frequency.
+
+### IndividualChuffAudioSourceConfig
+
+Controls the individual chuff clips.
+
+## Using vanilla chuffs
+
+Because the chuffing setup is extremely complex, you can instead use the vanilla chuffing setup with this component. All you need to do is assing the ports and CCL will take care of the rest.
+
+> [!NOTE]
+> Currently, this only sounds correct with 2 cylinder locomotives.
