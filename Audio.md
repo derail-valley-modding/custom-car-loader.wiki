@@ -24,7 +24,7 @@ These are used for any sounds that are constantly affected by ports.
 
 ### Layers
 
-Layered audio uses layers for complex output. The DE2's engine at idle has 3 layers, the engine itself, the shaft, and the compressor's whine.
+Layered audio uses layers for complex output. The DE6's engine at idle has 3 layers, the engine itself, the shaft, and the compressor's whine.
 
 Each layer has its own audio source. Position them where you want the sound to come from.
 
@@ -35,3 +35,23 @@ Each sound source you want affected by [the doppler effect](https://www.youtube.
 ### LayeredAudioPortReaderProxy
 
 To actually affect the `LayeredAudioProxy` component, you'll need `LayeredAudioPortReaderProxy` components on the same object. Multiple can affect the same audio.
+
+## Using vanilla systems
+
+It is also possible to simply use an audio system from one of the base game's locomotives. Using the component `CopyVanillaAudioSystem`, you only need to position the GameObject where you want the sound to come from, and assign the correct port(s).
+
+Some sound systems with multiple layers allow you to also change the position of each of them (like the DE6's mentioned above).
+
+## Cylinder cocks
+
+Cylinder cocks require a bit more setup than your usual sound, and have a dedicated component.
+
+It is important to note the order in which you assing each cylinder's audio. The first cylinder should have its piston at one of the ends.
+
+![image](https://github.com/derail-valley-modding/custom-car-loader/assets/9304724/edc8b32b-6a38-499d-bcd1-b00236c660a7)
+
+> [!WARNING]
+> The GameObjects assigned must have either a `LayeredAudioProxy` or a `CopyVanillaAudioSystem`!
+
+## Chuffing
+
