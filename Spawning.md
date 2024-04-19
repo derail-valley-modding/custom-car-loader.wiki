@@ -26,6 +26,8 @@ Length of tracks at each station:
 * Iron Mine West: 25m
 * Machine Factory A-1: 130m
 * Machine Factory Roundhouse: 4x 45m
+* Oil Well Central: 32m
+* Oil Well North: 40m
 * Sawmill: 90m
 * Steel Mill Turntable: 2x 35m
 
