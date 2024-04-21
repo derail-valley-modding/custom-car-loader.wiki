@@ -13,11 +13,11 @@
 
 Any resource in a `ResourceContainerProxy` component contributes to a car's total mass. The density of each resource is as follows:
 
-| Fuel | Sand | Oil | Water | Coal |
-| ---- | ---- | --- | ----- | ---- |
-| 0.85 | 1.65 | 0.9 |     1 |  0.9 |
+| Fuel | Sand | Oil | Water | Coal | Electric Charge |
+| ---- | ---- | --- | ----- | ---- | --------------- |
+| 0.85 | 1.65 | 0.9 |     1 |  0.9 |               0 |
 
-Anything else defaults to a value of one.
+Anything else defaults to a value of one (`1`).
 
 Total mass is the amount in the container multiplied by the density.
 
