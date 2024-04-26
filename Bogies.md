@@ -29,7 +29,7 @@ The small rectangle indicates the pivot of the bogie only, it is not part of the
 
 | DE2 | Handcar Front | Handcar Rear |
 | :-: | :-----------: | :----------: |
-| ![image](https://github.com/derail-valley-modding/custom-car-loader/assets/9304724/008cea27-242f-4ac7-91cf-2a9d457f0dba) | ![image](https://github.com/derail-valley-modding/custom-car-loader/assets/9304724/91d68eea-0357-48a8-9f58-eef86e9a113c) | - |
+| ![image](https://github.com/derail-valley-modding/custom-car-loader/assets/9304724/008cea27-242f-4ac7-91cf-2a9d457f0dba) | ![image](https://github.com/derail-valley-modding/custom-car-loader/assets/9304724/91d68eea-0357-48a8-9f58-eef86e9a113c) | ![image](https://github.com/derail-valley-modding/custom-car-loader/assets/9304724/3fd0bc57-ba98-4603-acff-d4f7cccf3dbf) |
 
 | S282 Front | S282 Rear | Microshunter |
 | :--------: | :-------: | :----------: |
