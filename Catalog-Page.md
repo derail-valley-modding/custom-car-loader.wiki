@@ -1,5 +1,7 @@
 Optionally, you can include a catalog page with your rolling stock. Optional fields have a tooltip indicating so.
 
+<img src="https://github.com/derail-valley-modding/custom-car-loader/assets/9304724/d9cd998b-3b14-42e7-89cc-fe2c3c679fd3" width="50%">
+
 ## Licenses
 
 A vehicle can either be unlocked with a garage key or licenses, not both.
