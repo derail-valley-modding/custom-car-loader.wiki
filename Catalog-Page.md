@@ -8,6 +8,20 @@ A vehicle can either be unlocked with a garage key or licenses, not both.
 
 The `Car Type Id` field is used for rolling stock that spawns naturally in the world. As the spawning is defined by livery, but the game expects train types on spawn chance calculations, you have to input the ID of the vehicle manually.
 
+## Spawn locations
+
+Next to the licenses and below the header are the spawn locations and rates. CCL will automatically calculate the chances from your installed mods, so what you see in-game may change between sessions.
+
+| Bar colour | Spawn chance |
+| ---------- | ------------ |
+| ![spawn_99+](https://github.com/derail-valley-modding/custom-car-loader/assets/9304724/2820ac6f-2977-4e80-bbdf-c9cfd2f5a8e0) | Chance to spawn at MF is >= 99% |
+| ![spawn_50+](https://github.com/derail-valley-modding/custom-car-loader/assets/9304724/ff65b383-4c76-47f0-b2fc-bb7df3cd72fa) | Chance to spawn at HB is >= 50% and < 99% |
+| ![spawn_0+](https://github.com/derail-valley-modding/custom-car-loader/assets/9304724/feaa32fd-7894-47cc-86ba-40bb2497a047) | Chance to spawn at FF is < 50% |
+| ![spawn_none](https://github.com/derail-valley-modding/custom-car-loader/assets/9304724/1b7965e9-b5c5-4ac7-ba83-c669c1c6f87b) | Cannot spawn at the station (in this case, FM) |
+
+> [!IMPORTANT]
+> Spawn locations will only show up on the base map. Custom maps will have the can't spawn icon on all stations.
+
 ## Diagram
 
 The diagram section is composed by 3 things:
