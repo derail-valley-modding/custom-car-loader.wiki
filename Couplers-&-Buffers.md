@@ -4,25 +4,105 @@ Dummy coupler/buffer rigs are provided in the car template. These must stay at X
 <details>
 <summary>Vanilla buffer models</summary>
 
-| Buffer02 | Buffer03 | Buffer04 |
-| -------- | -------- | -------- |
-| ![buffer](https://github.com/derail-valley-modding/custom-car-loader/assets/9304724/8a9bfc8c-b34a-4bc1-9fa0-fa6f4e5b7d39) | ![buffer](https://github.com/derail-valley-modding/custom-car-loader/assets/9304724/46629a7f-f43e-4fd5-bbea-935de7441cd3) | ![buffer](https://github.com/derail-valley-modding/custom-car-loader/assets/9304724/4675762a-f55b-4004-b489-e7e69f3d196a) |
-| Boxcar | Stock, DE2, DH4, DM3 | Gondola, S060 |
+<table width="100%">
+  <thead><tr>
+    <th width="33%">Buffer02</th>
+    <th width="33%">Buffer03</th>
+    <th width="33%">Buffer04</th>
+  </tr></thead>
+  <tbody><tr>
+    <td><img src="https://github.com/derail-valley-modding/custom-car-loader/assets/9304724/8a9bfc8c-b34a-4bc1-9fa0-fa6f4e5b7d39"/></td>
+    <td><img src="https://github.com/derail-valley-modding/custom-car-loader/assets/9304724/46629a7f-f43e-4fd5-bbea-935de7441cd3"/></td>
+    <td><img src="https://github.com/derail-valley-modding/custom-car-loader/assets/9304724/4675762a-f55b-4004-b489-e7e69f3d196a"/></td>
+  </tr>
+  <tr>
+    <td><ul>
+      <li>Boxcar</li>
+    </ul></td>
+    <td><ul>
+      <li>Stock</li>
+      <li>DE2</li>
+      <li>DH4</li>
+      <li>DM3</li>
+    </ul></td>
+    <td><ul>
+      <li>Gondola</li>
+      <li>S060</li>
+    </ul></td>
+  </tr></tbody>
+</table>
 
-| Buffer05 | Buffer06 | Buffer07 |
-| -------- | -------- | -------- |
-| ![buffer](https://github.com/derail-valley-modding/custom-car-loader/assets/9304724/579a0eb7-a633-45f7-885a-18a3428ce3b9) | ![buffer](https://github.com/derail-valley-modding/custom-car-loader/assets/9304724/280c1663-bae4-47e2-b224-fa4d47c90793) | ![buffer](https://github.com/derail-valley-modding/custom-car-loader/assets/9304724/cd798913-cfa5-4f35-9c4e-10c5f56fb99e) |
-| DE6, DE6 Slug, Microshunter | Boxcar Military, Refrigerator | Caboose, Tank, Short Tank |
+<table>
+  <thead><tr>
+    <th width="33%">Buffer05</th>
+    <th width="33%">Buffer06</th>
+    <th width="33%">Buffer07</th>
+  </tr></thead>
+  <tbody><tr>
+    <td><img src="https://github.com/derail-valley-modding/custom-car-loader/assets/9304724/579a0eb7-a633-45f7-885a-18a3428ce3b9"/></td>
+    <td><img src="https://github.com/derail-valley-modding/custom-car-loader/assets/9304724/280c1663-bae4-47e2-b224-fa4d47c90793"/></td>
+    <td><img src="https://github.com/derail-valley-modding/custom-car-loader/assets/9304724/cd798913-cfa5-4f35-9c4e-10c5f56fb99e"/></td>
+  </tr>
+  <tr>
+    <td><ul>
+      <li>DE6</li>
+      <li>DE6 Slug</li>
+      <li>Microshunter</li>
+    </ul></td>
+    <td><ul>
+      <li>Boxcar Military</li>
+      <li>Refrigerator</li>
+    </ul></td>
+    <td><ul>
+      <li>Caboose</li>
+      <li>Tank</li>
+      <li>Short Tank</li>
+    </ul></td>
+  </tr></tbody>
+</table>
 
-| Buffer08 | Buffer09 |
-| -------- | -------- |
-| ![buffer](https://github.com/derail-valley-modding/custom-car-loader/assets/9304724/69b49cb1-bbb5-4059-ab27-3171c6f15423) | ![buffer](https://github.com/derail-valley-modding/custom-car-loader/assets/9304724/de52d9e3-4bed-491d-863f-9e712fad50b8) |
-| Passenger | Autorack, Flatbed, Flatbed Military, Flatbed Stakes, Hopper, Nuclear Flask |
+<table>
+  <thead><tr>
+    <th width="50%">Buffer08</th>
+    <th width="50%">Buffer09</th>
+  </tr></thead>
+  <tbody><tr>
+    <td><img src="https://github.com/derail-valley-modding/custom-car-loader/assets/9304724/69b49cb1-bbb5-4059-ab27-3171c6f15423"/></td>
+    <td><img src="https://github.com/derail-valley-modding/custom-car-loader/assets/9304724/de52d9e3-4bed-491d-863f-9e712fad50b8"/></td>
+  </tr>
+  <tr>
+    <td><ul>
+      <li>Passenger</li>
+    </ul></td>
+    <td><ul>
+      <li>Autorack</li>
+      <li>Flatbed</li>
+      <li>Flatbed Military</li>
+      <li>Flatbed Stakes</li>
+      <li>Hopper</li>
+      <li>Nuclear Flask</li>
+    </ul></td>
+  </tr></tbody>
+</table>
 
-| S282A | S282B |
-| ----- | ----- |
-| ![buffer](https://github.com/derail-valley-modding/custom-car-loader/assets/9304724/5095a023-db32-4f04-b4e9-65efc9b47e7f) | ![buffer](https://github.com/derail-valley-modding/custom-car-loader/assets/9304724/b2cd6827-828a-4389-9348-f4e1233313ec) |
-| S282A (only front side) | S282B (only rear side) |
+<table>
+  <thead><tr>
+    <th width="50%">S282A</th>
+    <th width="50%">S282B</th>
+  </tr></thead>
+  <tbody><tr>
+    <td><img src="https://github.com/derail-valley-modding/custom-car-loader/assets/9304724/5095a023-db32-4f04-b4e9-65efc9b47e7f"/></td>
+    <td><img src="https://github.com/derail-valley-modding/custom-car-loader/assets/9304724/b2cd6827-828a-4389-9348-f4e1233313ec"/></td>
+  </tr>
+  <tr>
+    <td><ul>
+      <li>S282A (only front side)</li>
+    </ul></td>
+    <td><ul>
+      <li>S282B (only rear side)</li>
+    </ul></td>
+  </tr></tbody>
+</table>
 
 </details>
 
