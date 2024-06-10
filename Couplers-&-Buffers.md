@@ -47,7 +47,7 @@ Dummy coupler/buffer rigs are provided in the car template. These must stay at X
     <td><ul>
       <li>DE6</li>
       <li>DE6 Slug</li>
-      <li>Microshunter</li>
+      <li>BE2 (Microshunter)</li>
     </ul></td>
     <td><ul>
       <li>Boxcar Military</li>
