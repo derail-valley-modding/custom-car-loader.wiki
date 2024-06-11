@@ -5,7 +5,7 @@ If you do not want to use custom bogies, all you need to do is position them in 
 If you do want to use your own custom bogies, select the `Custom` option in the car livery, and follow the structure and instructions outlined in the rest of this page.
 
 <details>
-<summary>Default wheel sizes</summary>
+<summary>Wheel radii for vanilla bogies</summary>
 
 * Default: 0.459m
 * DE2: 0.5025m
@@ -19,7 +19,7 @@ If you do want to use your own custom bogies, select the `Custom` option in the 
 </details>
 
 <details>
-<summary>Default bogie models</summary>
+<summary>Vanilla bogie models</summary>
 
 The small rectangle indicates the pivot of the bogie only, it is not part of the model.
 
@@ -68,10 +68,8 @@ The S282's bogies are very offset from the centre and include extra, invisible a
   * bogie_car
     * [axle]
     * bogie2brakes
-      * Bogie2Brakes
       * Bogie2BrakePads
     * Other meshes part of the bogie structure
-        
 
 The top transform must be named BogieF or BogieR. The single child must be named bogie_car (to be detected by the TrainCar script in-game). If your custom bogie needs to be moved up or down, bogie_car can be adjusted in the y axis (only move BogieF and BogieR in the z axis).
 
