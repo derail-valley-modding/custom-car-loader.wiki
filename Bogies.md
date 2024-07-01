@@ -14,6 +14,8 @@ If you do want to use your own custom bogies, select the `Custom` option in the 
 * DM3: 0.536m
 * S060: 0.712m
 * S282: 0.712m
+  * Front axle: 0.355m
+  * Rear axle: 0.575m
 * Handcar: 0.290m
 * Microshunter: 0.325m
 </details>
