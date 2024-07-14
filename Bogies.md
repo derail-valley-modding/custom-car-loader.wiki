@@ -105,9 +105,9 @@ Following the bogie structure from above, brake glows are automatically setup. H
 If you want to make the brake pads glow with custom colours, you can assign the `CustomBrakeGlow` component to the root of the prefab too. The gradient should start at black with 0 intensity to correctly display.
 
 > [!IMPORTANT]
-> Please make sure the material assigned to all brake pads has the `Emission` property set to true.
-> 
-> ![image](https://github.com/derail-valley-modding/custom-car-loader/assets/9304724/447460c5-1f41-4796-bd51-d1ee1966db3d)
+> The material used for brake pads needs both the `Emission` and `Enable GPU Instancing` properties set to true, and `Global Illumination` set to none.
+>
+> It is safe to share the same material with the rest of the bogie (bogie parts and axles).
 
 ## Bogie Colliders
 
