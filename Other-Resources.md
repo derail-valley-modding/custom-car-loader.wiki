@@ -14,10 +14,10 @@
 Any resource in a `ResourceContainerProxy` component contributes to a car's total mass. The density of each resource is as follows:
 
 | Fuel | Sand | Oil | Water | Coal | Electric Charge |
-| ---- | ---- | --- | ----- | ---- | --------------- |
-| 0.85 | 1.65 | 0.9 |     1 |  0.9 |               0 |
+| :--: | :--: | :-: | :---: | :--: | :-------------: |
+| 0.85 |  1.0 | 0.9 |   1.0 |  1.0 |               0 |
 
-Anything else defaults to a value of one (`1`).
+Anything else defaults to a value of one (`1.0`).
 
 Total mass is the amount in the container multiplied by the density.
 
@@ -52,3 +52,9 @@ For width, 3.7m covers most track, including entering service sheds.
 The car's icon must follow some specific sizes to fit. Below is a template with the correct dimensions, with wheels in place to match the standard length of a car.
 
 ![image](https://github.com/derail-valley-modding/custom-car-loader/assets/9304724/43c8af06-2b4b-4c0a-ae86-b6fa54d784b1)
+
+Here's a palette of all colours used by DV.
+
+![vehicle_icons_palette](https://github.com/user-attachments/assets/40f80d77-6051-4c5b-b95c-947b8e15de2c)
+
+For Paint.NET users, you can import this file as a palette: [dv-vehicles.txt](https://github.com/user-attachments/files/20718195/dv-vehicles.txt)
