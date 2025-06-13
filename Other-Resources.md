@@ -57,4 +57,4 @@ Here's a palette of all colours used by DV.
 
 ![vehicle_icons_palette](https://github.com/user-attachments/assets/40f80d77-6051-4c5b-b95c-947b8e15de2c)
 
-For Paint.NET users, you can import this file as a palette: [dv-vehicles.txt](https://github.com/user-attachments/files/20718195/dv-vehicles.txt)
+For Paint.NET users, you can import this file as a palette: [dv-vehicles.txt](https://github.com/user-attachments/files/20718774/dv-vehicles.txt)
