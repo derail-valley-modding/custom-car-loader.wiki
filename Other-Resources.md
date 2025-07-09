@@ -21,6 +21,13 @@ Anything else defaults to a value of one (`1.0`).
 
 Total mass is the amount in the container multiplied by the density.
 
+# Battery Voltage
+
+You can find the minimum and maximum voltages used in DV based on the battery chemistry used:
+| Chemistry | Min Voltage  | Max Voltage  |
+| :-------: | :----------: | :----------: |
+| Lead Acid | Cells * 1.94 | Cells * 2.15 |
+
 # Gauges
 
 ## Track Gauge
