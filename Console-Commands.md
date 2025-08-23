@@ -8,10 +8,10 @@ CCL provides some console commands for certain functionality.
 
 * Prints all car load failures.
 
-### `CCL.AddPortPlotter [id]`
+### `CCL.AddPortPlotter [<id>]`
 
 * Adds or gets a SimPortPlotter to the vehicle with the provided ID or, if no ID is provided, the last used locomotive.
 
-### `CCL.Trainset [id]`
+### `CCL.Trainset [<id>]`
 
 * Prints the trainset of the vehicle with the provided ID or, if no ID is provided, the current vehicle.
