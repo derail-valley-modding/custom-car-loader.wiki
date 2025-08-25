@@ -15,3 +15,7 @@ CCL provides some console commands for certain functionality.
 ### `CCL.Trainset [<id>]`
 
 * Prints the trainset of the vehicle with the provided ID or, if no ID is provided, the current vehicle.
+
+### `CCL.SpawnChance <station id> <livery id>`
+
+* Prints the spawn chance of a vehicle at a station. Do note the command takes in a livery, but spawn chances are stored only for types.
