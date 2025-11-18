@@ -55,6 +55,10 @@ By default, a control is assigned to a port. Fuses are not ports, so they requir
 
 Due to the way controls work, it is convenient to have the control positioned at the local origin. This option will automatically adjust your object to fit an easy to use structure, without changing any position/rotation of your model. It should be enabled most of the time.
 
+# Keybinds
+
+After setting up your control object, you can right click it in the hierarchy and find `CCL > Setup Control Controls` in the context menu. This will open a second wizard which can set up the keybinds for specific controls automatically.
+
 # Puller Setup
 
 Pullers require a more strict setup to work.
