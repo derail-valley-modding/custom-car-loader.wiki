@@ -21,6 +21,45 @@ Anything else defaults to a value of one (`1.0`).
 
 Total mass is the amount in the container multiplied by the density.
 
+# Damage Properties
+
+The damage property values of base game rolling stock. All liveries are the same for each type unless stated. If something isn't here, it follows the defaults at the bottom of the table.
+
+| Vehicle            | Max Health | Damage Res | Damage Mult | Fire Res | Fire Damage Mult | Tolerance | Ignore Damage |
+| :----------------- | :--------: | :--------: | :---------: | :------: | :--------------: | :-------: | :-----------: |
+| DE2                |       5600 |       25   |           1 |     7.5  |                1 |     0.01  |           ❌ |
+| DE6                |       8400 |       37.5 |           1 |    11.25 |                1 |     0.02  |           ❌ |
+| DE6 Slug           |       5600 |       37.5 |           1 |    11.25 |                1 |     0.02  |           ❌ |
+| DH4                |       5600 |       27.5 |           1 |    11.25 |                1 |     0.015 |           ❌ |
+| DM3                |       7280 |       50   |           1 |    15    |                1 |     0.022 |           ❌ |
+| S060               |      11200 |       37.5 |           1 |    37.5  |                1 |     0.04  |           ❌ |
+| S282A              |      17920 |       37.5 |           1 |    37.5  |                1 |     0.04  |           ❌ |
+| S282B              |       7280 |       37.5 |           1 |    37.5  |                1 |     0.04  |           ❌ |
+| Handcar            |        280 |      125   |           1 |    15    |                1 |     0.1   |           ✔️ |
+| - |
+| Caboose            |       7280 |       50   |           1 |    15    |                1 |     0.022 |           ✔️ |
+| Utility Flatbed    |       6720 |       25   |           1 |     7.5  |                1 |     0.02  |           ✔️ |
+| - |
+| Autorack           |       8400 |       22.5 |           1 |    30    |                1 |     0.05  |           ❌ |
+| Boxcar             |       4480 |       22.5 |           1 |     6    |                1 |     0.02  |           ❌ |
+| Boxcar (Military)  |       7840 |       25   |           1 |     7.5  |                1 |     0.02  |           ❌ |
+| Covered Hopper     |       9520 |       35   |           1 |    16.5  |                1 |     0.06  |           ❌ |
+| Flatbed            |       7840 |       50   |           1 |     9    |                1 |     0.05  |           ❌ |
+| Flatbed (Stakes)   |       8400 |       50   |           1 |     9    |                1 |     0.05  |           ❌ |
+| Flatbed (Military) |      11200 |       50   |           1 |     9    |                1 |     0.05  |           ❌ |
+| Gondola            |       8960 |       35   |           1 |    16.5  |                1 |     0.06  |           ❌ |
+| Hopper             |      10080 |       27.5 |           1 |    16.5  |                1 |     0.07  |           ❌ |
+| Nuclear Flask      |      14000 |       37.5 |           1 |    30    |                1 |     0.08  |           ❌ |
+| Passenger          |      14560 |       15   |           1 |     4.5  |                1 |     0.01  |           ❌ |
+| Refrigerator       |       5040 |       25   |           1 |     9    |                1 |     0.014 |           ❌ |
+| Stock              |       4480 |       22.5 |           1 |     6    |                1 |     0.02  |           ❌ |
+| Tank (Gas)         |       9520 |       27.5 |           1 |     9    |                1 |     0.02  |           ❌ |
+| Tank (Oil)         |       7280 |       27.5 |           1 |     9    |                1 |     0.02  |           ❌ |
+| Tank (Chem)        |      11200 |       27.5 |           1 |    22.5  |                1 |     0.02  |           ❌ |
+| Tank (Food)        |       7280 |       27.5 |           1 |     9    |                1 |     0.02  |           ❌ |
+| - |
+| DEFAULTS           |       8000 |       50   |           1 |     7.5  |                1 |     0.01  |           ❌ |
+
 # Battery Voltage
 
 You can find the minimum and maximum voltages used in DV based on the battery chemistry used:
