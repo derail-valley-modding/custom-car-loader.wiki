@@ -26,7 +26,7 @@ Total mass is the amount in the container multiplied by the density.
 The damage property values of base game rolling stock. All liveries are the same for each type unless stated. If something isn't here, it follows the defaults at the bottom of the table.
 
 | Vehicle            | Max Health | Damage Res | Damage Mult | Fire Res | Fire Damage Mult | Tolerance | Ignore Damage |
-| :----------------- | ---------: | ---------: | ----------: | -------: | ---------------: | --------: | ------------: |
+| :----------------- | ---------: | ---------: | ----------: | -------: | ---------------: | --------: | :-----------: |
 | DE2                |       5600 |       25   |           1 |     7.5  |                1 |     0.01  |           ❌ |
 | DE6                |       8400 |       37.5 |           1 |    11.25 |                1 |     0.02  |           ❌ |
 | DE6 Slug           |       5600 |       37.5 |           1 |    11.25 |                1 |     0.02  |           ❌ |
@@ -160,4 +160,4 @@ For Paint.NET users, you can import this file as a palette: [dv-vehicles.txt](ht
 
 # TextMeshPro
 
-If you need to use TMP, you must use the same version Derail Valley uses: `2.2.0-preview3`.
+If you need to use TMP, you **MUST** use the same version Derail Valley uses: `2.2.0-preview3`.
