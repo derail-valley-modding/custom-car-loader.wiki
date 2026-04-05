@@ -60,6 +60,59 @@ The damage property values of base game rolling stock. All liveries are the same
 | - |
 | DEFAULTS           |       8000 |       50   |           1 |     7.5  |                1 |     0.01  |           ❌ |
 
+# HP and Prices
+
+The prices and HP of the base game rolling stock. Only locomotives have HP values and prices. Body HP is in the next section, as it is part of a different structure.
+
+| Vehicle            | Wheel HP | Mechanical Powertrain HP | Electrical Powertrain HP |
+| :----------------- | :------: | :----------------------: | :----------------------: |
+| DE2                |     1000 |                     1000 |                     1000 |
+| DE6                |     2000 |                     2500 |                     2000 |
+| DE6 Slug           |     2000 |                        0 |                     2000 |
+| DH4                |     1500 |                     1500 |                        0 |
+| DM3                |     1500 |                     1500 |                        0 |
+| DM1U               |     1500 |                     1500 |                        0 |
+| S060               |     1000 |                     2500 |                        0 |
+| S282A              |     2000 |                     2500 |                        0 |
+| S282B              |     1000 |                        0 |                        0 |
+| Microshunter       |     1000 |                        0 |                     1000 |
+| Handcar            |        0 |                        0 |                        0 |
+
+| Vehicle            | Body Price | Wheels Price | E. Powertrain Price | M. Powertrain Price |
+| :----------------- | :--------: | :----------: | :-----------------: | :-----------------: |
+| DE2                |      26000 |        22500 |               22000 |               18000 |
+| DE6                |      48000 |        45000 |               50000 |               40000 |
+| DE6 Slug           |      24000 |        45000 |               50000 |                   0 |
+| DH4                |      51000 |        33750 |                   0 |               37000 |
+| DM3                |      23000 |        33750 |                   0 |               28000 |
+| DM1U               |      23000 |        33750 |                   0 |               28000 |
+| S060               |      25000 |        28000 |                   0 |               20000 |
+| S282A              |      38000 |        36000 |                   0 |               30000 |
+| S282B              |      22000 |         7000 |                   0 |                   0 |
+| Microshunter       |       6500 |         5625 |                5500 |                   0 |
+| Handcar            |       4000 |            0 |                   0 |                   0 |
+| - |
+| Caboose            |      40000 |            0 |                   0 |                   0 |
+| Utility Flatbed    |       3300 |            0 |                   0 |                   0 |
+| - |
+| Autorack           |      30000 |            0 |                   0 |                   0 |
+| Boxcar             |      20000 |            0 |                   0 |                   0 |
+| Boxcar (Military)  |      30000 |            0 |                   0 |                   0 |
+| Covered Hopper     |      43000 |            0 |                   0 |                   0 |
+| Flatbed            |      10000 |            0 |                   0 |                   0 |
+| Flatbed (Stakes)   |      14000 |            0 |                   0 |                   0 |
+| Flatbed (Military) |      20000 |            0 |                   0 |                   0 |
+| Gondola            |      17000 |            0 |                   0 |                   0 |
+| Hopper             |      30000 |            0 |                   0 |                   0 |
+| Nuclear Flask      |      38000 |            0 |                   0 |                   0 |
+| Passenger          |      60000 |            0 |                   0 |                   0 |
+| Refrigerator       |      26000 |            0 |                   0 |                   0 |
+| Stock              |      12000 |            0 |                   0 |                   0 |
+| Tank (Gas)         |      40000 |            0 |                   0 |                   0 |
+| Tank (Oil)         |      32000 |            0 |                   0 |                   0 |
+| Tank (Chem)        |      45000 |            0 |                   0 |                   0 |
+| Tank (Food)        |      25000 |            0 |                   0 |                   0 |
+
 # Battery Voltage
 
 You can find the minimum and maximum voltages used in DV based on the battery chemistry used:
