@@ -26,7 +26,7 @@ Total mass is the amount in the container multiplied by the density.
 The damage property values of base game rolling stock. All liveries are the same for each type unless stated. If something isn't here, it follows the defaults at the bottom of the table.
 
 | Vehicle            | Max Health | Damage Res | Damage Mult | Fire Res | Fire Damage Mult | Tolerance | Ignore Damage |
-| :----------------- | :--------: | :--------: | :---------: | :------: | :--------------: | :-------: | :-----------: |
+| :----------------- | ---------: | ---------: | ----------: | -------: | ---------------: | --------: | ------------: |
 | DE2                |       5600 |       25   |           1 |     7.5  |                1 |     0.01  |           ❌ |
 | DE6                |       8400 |       37.5 |           1 |    11.25 |                1 |     0.02  |           ❌ |
 | DE6 Slug           |       5600 |       37.5 |           1 |    11.25 |                1 |     0.02  |           ❌ |
@@ -62,10 +62,10 @@ The damage property values of base game rolling stock. All liveries are the same
 
 # HP and Prices
 
-The prices and HP of the base game rolling stock. Only locomotives have HP values and prices. Body HP is in the next section, as it is part of a different structure.
+The prices and HP of the base game rolling stock. Only locomotives have HP values and prices. Body HP is in the previous section, as it is part of a different structure.
 
 | Vehicle            | Wheel HP | Mechanical Powertrain HP | Electrical Powertrain HP |
-| :----------------- | :------: | :----------------------: | :----------------------: |
+| :----------------- | -------: | -----------------------: | -----------------------: |
 | DE2                |     1000 |                     1000 |                     1000 |
 | DE6                |     2000 |                     2500 |                     2000 |
 | DE6 Slug           |     2000 |                        0 |                     2000 |
@@ -79,7 +79,7 @@ The prices and HP of the base game rolling stock. Only locomotives have HP value
 | Handcar            |        0 |                        0 |                        0 |
 
 | Vehicle            | Body Price | Wheels Price | E. Powertrain Price | M. Powertrain Price |
-| :----------------- | :--------: | :----------: | :-----------------: | :-----------------: |
+| :----------------- | ---------: | -----------: | ------------------: | ------------------: |
 | DE2                |      26000 |        22500 |               22000 |               18000 |
 | DE6                |      48000 |        45000 |               50000 |               40000 |
 | DE6 Slug           |      24000 |        45000 |               50000 |                   0 |
