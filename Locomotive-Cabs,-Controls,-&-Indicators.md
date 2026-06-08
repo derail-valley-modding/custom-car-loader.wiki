@@ -1,3 +1,17 @@
+# THIS PAGE IS OUTDATED
+
+Please use the other pages for the information contained in here.
+
+***
+
+***
+
+***
+
+***
+
+***
+
 # Cab Teleportation & Audio Dampening
 The "teleport to cab" functionality when hovering over a loco is controlled by a special transform on the **exterior** prefab. This transform must be a child of the root of the prefab named "[cab]". The location of this transform is the position and rotation that the player will be moved to when teleporting inside. You must have at least one collider component as a child of the [cab], the teleport prompt appears when pointing at this collider.  The collider must also have the "Is Trigger" flag set! Finally, any mesh renderers you add to children of [cab] will be visible when hovering and invisible otherwise - this is how the blue window effect is created. You can add multiple cabs, but the name of each must start with "[cab]". You can add a number at the end of the name in order to uniquely identify each cab region. When adding door and windows (see Custom Controls section below), you can associate each opening with a certain cab number so that moving the door or window will properly let in sound from outside. You can also disable the audio dampening feature if your locomotive has an open-air cab by changing the "Muffle Interior Audio" checkbox on the car setup script.
 
