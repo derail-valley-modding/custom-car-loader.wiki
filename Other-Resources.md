@@ -113,6 +113,23 @@ The prices and HP of the base game rolling stock. Only locomotives have HP value
 | Tank (Chem)        |      45000 |            0 |                   0 |                   0 |
 | Tank (Food)        |      25000 |            0 |                   0 |                   0 |
 
+# Other Stats
+
+| Vehicle            | Empty Mass | Bogie Suspension Mult | Rolling Resistance | Wheel Slide Friction | Wheelslip Friction | Braking Force Mult |
+| :----------------- | ---------: | --------------------: | -----------------: | -------------------: | -----------------: | -----------------: |
+| DE2                |      37000 |                     1 |              0.002 |               0.2    |              0.2   |              1.(6) |
+| DE6                |     119150 |                     1 |              0.002 |               0.23   |              0.23  |              1.(6) |
+| DE6 Slug           |     125000 |                     1 |              0.002 |               0.23   |              0.23  |              1.(6) |
+| DH4                |      74230 |                     1 |              0.002 |               0.23   |              0.23  |              1.(6) |
+| DM3                |      50385 |                     1 |              0.002 |               0.18   |              0.277 |              1.(6) |
+| DM1U               |      10000 |                     1 |              0.002 |               0.182  |              0.28  |              1     |
+| S060               |      41000 |                     1 |              0.005 |               0.169  |              0.26  |              1.4   |
+| S282A              |     111000 |                     1 |              0.005 |               0.156  |              0.24  |              1.4   |
+| S282B              |      10000 |                     1 |              0.002 |               0.13   |              0.2   |              1.4   |
+| Microshunter       |      11600 |                     1 |              0.002 |               0.33   |              0.33  |              1.(6) |
+| Handcar            |        250 |                     1 |              0.035 |               1.3    |              0.6   |              1.4   |
+| DEFAULT            |          - |                     1 |              0.002 |               0.13   |              0.2   |              1     |
+
 # Battery Voltage
 
 You can find the minimum and maximum voltages used in DV based on the battery chemistry used:
@@ -132,13 +149,13 @@ Depending where you are on the map, the amount of space you have for a wagon cha
 
 ![Loading gauge](https://github.com/derail-valley-modding/custom-car-loader/assets/9304724/d3054b8b-cad8-4333-8fcd-ebeccc4efb6f)
 
-A car that is at most 3.7m wide and 5m tall will fit everywhere in the valley (except Sawmill, which has a height limit of 4.5m on one of its yards but that will be raised in the future).
+A car that is at most 3.4m wide and 5m tall will fit everywhere in the valley (except Sawmill, which has a height limit of 4.5m on one of its yards but that will be raised in the future). The diagram has a value of 3.7m, however the addition of Oil Refinery reduced side clearances, so keep that station in mind.
 
 Catenary will be at a height of 6m, so you should still strive to be below that value.
 
 Tunnels have a height at the centre of 7m, however they are oval in shape. You should completely avoid the red area.
 
-For width, 3.7m covers most track, including entering service sheds. 
+For width, 3.4m covers most track, including entering service sheds. 
 
 > [!TIP]
 > Most vanilla rolling stock has a max height of 4m and max width of 3.2m.
