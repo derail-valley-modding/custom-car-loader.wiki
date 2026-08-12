@@ -12,6 +12,7 @@ If you do want to use your own custom bogies, select the `Custom` option in the 
 * DE6: 0.5335m
 * DH4: 0.535m
 * DM3: 0.536m
+* DM1U: 0.42m
 * S060: 0.712m
 * S282: 0.712m
   * Front axle: 0.355m
