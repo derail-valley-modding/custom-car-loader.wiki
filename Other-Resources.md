@@ -178,7 +178,7 @@ For width, 3.4m covers most track, including entering service sheds.
 
 The car's icon must follow some specific sizes to fit. Below is a template with the correct dimensions, with wheels in place to match the standard length of a car.
 
-![image](https://github.com/derail-valley-modding/custom-car-loader/assets/9304724/43c8af06-2b4b-4c0a-ae86-b6fa54d784b1)
+![image](https://github.com/user-attachments/assets/f82340b8-e250-4d77-a163-5deb0adb110e)
 
 Here's a palette of all colours used by DV.
 
