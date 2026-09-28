@@ -13,23 +13,27 @@ You can add locomotives to vanilla spawning tracks. Just add a spawn group and s
 
 Length of tracks at each station:
 
-* City South West: 150m
-* Coal Mine: 50m
-* Food Factory: 2x 50m
+* City South: 110m
+* City West: 155m
+* Coal Mine East: 50m
+* Coal Mine South: 170m
+* Coal Power Plant: 270m
 * Farm: 300m
+* Food Factory: 2x 50m
 * Forest Central: 60m
-* Forest South: 64m
+* Forest South: 62m
 * Goods Factory: 2x 60m
-* Harbour A-1: 65m
+* Harbour A1: 65m
 * Harbour Roundhouse: 4x 45m
-* Iron Mine East: 48m
+* Iron Mine East: 45m
 * Iron Mine West: 25m
-* Machine Factory A-1: 130m
+* Machine Factory A1: 140m
 * Machine Factory Roundhouse: 4x 45m
+* Oil Refinery: 130m
 * Oil Well Central: 32m
 * Oil Well North: 40m
-* Sawmill: 90m
-* Steel Mill Turntable: 2x 35m
+* Sawmill: 95m
+* Steel Mill Turntable: 2x 32m
 
 > [!NOTE]
 > Extra liveries will always spawn in order, and can't be rotated.
