@@ -152,7 +152,9 @@ You can find the minimum and maximum voltages used in DV based on the battery ch
 
 ## Track Gauge
 
-Derail Valley tracks use standard gauge (1435mm). You can use mods to change it, but you'll still need to make your car's wheels match standard to work properly.
+Derail Valley tracks use standard gauge (1435mm). You can use other gauges, but ensure you've checked "Use Custom Gauge", and specified the correct value. CCL will automatically add the Gauge mod to your requirements.
+
+You can use the `Regaugeable Meshes` component to regauge meshes that aren't part of the bogies. Those in the bogies will be regauged automatically.
 
 ## Loading Gauge
 
@@ -160,7 +162,7 @@ Depending where you are on the map, the amount of space you have for a wagon cha
 
 ![Loading gauge](https://github.com/derail-valley-modding/custom-car-loader/assets/9304724/d3054b8b-cad8-4333-8fcd-ebeccc4efb6f)
 
-A car that is at most 3.4m wide and 5m tall will fit everywhere in the valley (except Sawmill, which has a height limit of 4.5m on one of its yards but that will be raised in the future). The diagram has a value of 3.7m, however the addition of Oil Refinery reduced side clearances, so keep that station in mind.
+A car that is at most 3.4m wide and 5m tall will fit everywhere in the valley (except Sawmill, which has a height limit of 4.5m on one of its yards but that will be raised in the future). The diagram has a value of 3.7m due to station platforms, however the addition of Oil Refinery reduced side clearances, so keep that station in mind.
 
 Catenary will be at a height of 6m, so you should still strive to be below that value.
 
