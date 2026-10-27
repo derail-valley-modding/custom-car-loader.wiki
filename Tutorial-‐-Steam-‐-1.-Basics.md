@@ -56,4 +56,12 @@ After dragging in the model, we will unpack the prefab to be able to make struct
 
 This is a good time to change any structural part of your model's hierarchy. So if you want to group parts by LOD or type, it should be done now.
 
+Finally, we'll edit the AOShadow object so it matches our model.
+
+<img alt="7 3-shadow" src="https://github.com/user-attachments/assets/f64b81b3-d978-4bfe-99c4-38a5a3858041" />
+
+This is used for better looking shadows at higher quality settings of the game.
+
 With this, we can now go into the next major step: aligning the actual functional parts with the model.
+
+[`>> NEXT STEP >>`](https://github.com/derail-valley-modding/custom-car-loader/wiki/Tutorial-%E2%80%90-Steam-%E2%80%90-2.-Prefab-Basics)
