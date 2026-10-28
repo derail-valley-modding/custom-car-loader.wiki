@@ -1,6 +1,6 @@
 # 1. Car Plates and Colliders
 
-The easiest part to setup are the car plates. These are the `[car plate anchor1]` and `[car plate anchor2]` objects already in your prefab's structure. You can have either both, one of them, or none. You also cannot add more.
+The easiest part to setup are the car plates. These are the `[car plate anchor1]` and `[car plate anchor2]` objects already in your prefab's structure. You can have either both, one of them, or none. You cannot add more.
 
 For the colliders, please refer to the [Collider page](https://github.com/derail-valley-modding/custom-car-loader/wiki/Colliders). It explains the function of each type and how they should look like. We will cover the bogie colliders in the next step, so leave them as they were for now.
 
@@ -43,7 +43,7 @@ Once assigned, your prefab should display gizmos for the wheels. Radius matches 
 
 ### Effects
 
-At the root of the prefab, we'll add an `Extra Brake Renderers` component. This will let us assign the static brake shows to it for them to glow.
+At the root of the prefab, we'll add an `Extra Brake Renderers` component. This will let us assign the static brake shoes to it for them to glow.
 
 We'll create a new object named `[wheel sparks]`, and add the `Custom Wheel Slide Sparks` component to it. CCL would use the objects in `ContactPoints` by default, but those pivot with the bogies, which we do not want. After clicking `Auto Setup`, we've returned to that point, so let's move the new transforms near our wheels so that they do not move anymore.
 
@@ -78,9 +78,16 @@ Finally, we align the anchors to the new buffers.
 
 > [!IMPORTANT]
 > When moving coupler objects, move the green highlighted ones, not the models themselves.
+>
+> <img alt="valid_movables_hoses" src="https://github.com/user-attachments/assets/bb4a7d6d-b0f5-4c2e-a3f7-ad876b343f38" />
+>
+> Objects highlighted can be moved for custom positions. The root object can only be moved in the Z (blue) axis.
+
 
 With this, we can have slightly shorter buffers compared to the regular rolling stock without issues. If we were to export (we already have a basic piece of rolling stock that works in the game), this is how it'd look like:
 
 <img alt="buffer action" src="https://github.com/user-attachments/assets/fcc29d83-9d68-47ec-aa6e-397172f9a62a" />
 
 And with this step, we already have all the basics done, and will start looking at the interactables.
+
+[`<< PREVIOUS STEP <<`](https://github.com/derail-valley-modding/custom-car-loader/wiki/Tutorial-%E2%80%90-Steam-%E2%80%90-1.-Basics) [`>> NEXT STEP >>`](https://github.com/derail-valley-modding/custom-car-loader/wiki/Tutorial-%E2%80%90-Steam-%E2%80%90-3.-Interactable-Basics)
