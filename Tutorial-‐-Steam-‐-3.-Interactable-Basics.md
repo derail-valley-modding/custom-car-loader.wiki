@@ -73,6 +73,36 @@ A tender does not have only a handbrake (usually at least). We'll want to bring 
 
 But alas, we will not set them up just yet. While the handbrake did not require a simulation, if we're to have controls that remember their positions, we need ports, which are part of a simulation. Without that, going away from the vehicle and returning would reset them to their default positions. This might be fine in some situations, so don't feel like everything needs simulation because it has controls.
 
+# 3. First Export
+
+At this point we already have something that can be seen in the game. In fact, besides the lack of cargo, these were around the same steps needed for a custom wagon to work. So let's head to the pack asset and export. Remove the loco from the array for a faster export (the locomotive isn't really ready yet anyways).
+
+We'll probably get some warnings. Let's see if we can correct them.
+
+<img alt="14 1-first_export" src="https://github.com/user-attachments/assets/dfac8f7c-7925-4eb3-969f-ab0f19b3e0a3" />
+
+You can click on the 💡 button to open the relevant object where the warning or error is.
+
+1. No delete prevention set
+
+This means the tender, not being a generic car, should have something that stops it from despawning as soon as it has no purpose. We'll change the setting to be a time based car visit (when you interact with it, it resets a timer of 2h before it can despawn), and additionally the option that propagates to the front. This means the locomotive will also get its timer reset, since it is always coupled in the front of the tender.
+
+2. No icon
+
+Exactly what it says on the tin. If you have an icon made, you can set it, otherwise ignore this warning for now.
+
+3. No CustomizationPlacementMeshesProxy
+
+Our prefab lacks a critical component for the gadget system, allowing things to be attached to the tender. This is not only for functional gadgets, but also flags and other cosmetics. We'll add it to the root of the prefab, there's no need to change anything on its settings.
+
+4. Vehicle cannot be serviced
+
+Since we don't have a generic car, CCL will check that it can be detected by service stations, for repairs and resource refills. All we need is to add the `Service Collider` component to at least one of the colliders under `[collision]`. This means you can make the vehicle only detected if it has a specific part of it on the service station.
+
+Once that's taken care of, we redo the export process and the warnings should've gone away. We now have a nice tender ingame!
+
+<img alt="14 2-ingame" src="https://github.com/user-attachments/assets/e5d41ebf-b6b4-4d50-b7ab-71031fad43bb" />
+
 And so for the next major step, we'll get a simulation on our tender.
 
-[`<< PREVIOUS <<`](https://github.com/derail-valley-modding/custom-car-loader/wiki/Tutorial-%E2%80%90-Steam-%E2%80%90-2.-Prefab-Basics)
+[`<< PREVIOUS STEP <<`](https://github.com/derail-valley-modding/custom-car-loader/wiki/Tutorial-%E2%80%90-Steam-%E2%80%90-2.-Prefab-Basics)
