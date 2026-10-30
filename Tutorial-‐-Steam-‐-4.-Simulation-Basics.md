@@ -49,4 +49,4 @@ And that's it. We have a working tender. If we export again, it should already w
 
 For the next step, we'll get these new controls working correctly in the interactables.
 
-[`<< PREVIOUS STEP <<`](https://github.com/derail-valley-modding/custom-car-loader/wiki/Tutorial-‐-Steam-‐-3.-Interactable-Basics)
+[`<< PREVIOUS STEP <<`](https://github.com/derail-valley-modding/custom-car-loader/wiki/Tutorial-‐-Steam-‐-3.-Interactable-Basics) [`>> NEXT STEP >>`](https://github.com/derail-valley-modding/custom-car-loader/wiki/Tutorial-%E2%80%90-Steam-%E2%80%90-5.-Tender-Interactables)
