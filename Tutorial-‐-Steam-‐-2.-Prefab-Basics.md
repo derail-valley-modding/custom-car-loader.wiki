@@ -4,6 +4,12 @@ The easiest part to setup are the car plates. These are the `[car plate anchor1]
 
 For the colliders, please refer to the [Collider page](https://github.com/derail-valley-modding/custom-car-loader/wiki/Colliders). It explains the function of each type and how they should look like. We will cover the bogie colliders in the next step, so leave them as they were for now.
 
+### Ladders
+
+To make working ladders, we just cover the general ladder area with a box collider marked as trigger, and add the `Ladder` script. A gizmo will be drawn showing the upwards direction. Make sure the green arrows are always outside the object you want to climb.
+
+<img alt="8 0-ladders" src="https://github.com/user-attachments/assets/b5bd7095-4e05-4dfb-90f8-10f00530a352" />
+
 # 2. Bogies
 
 Everything in Derail Valley has 2 bogies. So even with this fixed wheel example, we must set it up as 2 bogies for correct physics behaviour.
