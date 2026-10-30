@@ -105,4 +105,4 @@ Once that's taken care of, we redo the export process and the warnings should've
 
 And so for the next major step, we'll get a simulation on our tender.
 
-[`<< PREVIOUS STEP <<`](https://github.com/derail-valley-modding/custom-car-loader/wiki/Tutorial-%E2%80%90-Steam-%E2%80%90-2.-Prefab-Basics)
+[`<< PREVIOUS STEP <<`](https://github.com/derail-valley-modding/custom-car-loader/wiki/Tutorial-%E2%80%90-Steam-%E2%80%90-2.-Prefab-Basics) [`>> NEXT STEP >>`](https://github.com/derail-valley-modding/custom-car-loader/wiki/Tutorial-%E2%80%90-Steam-%E2%80%90-4.-Simulation-Basics)
