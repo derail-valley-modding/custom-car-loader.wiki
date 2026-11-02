@@ -3,7 +3,7 @@
 We can now add the simulation. Using the wizard once again, we select the most relevant.
 
 > [!NOTE]
-> If you've been making a tank engine, then the simulation will contain the tender components in addition to the regular ones.
+> If you've been making a tank engine (S060 basis), then the simulation will contain the tender components in addition to the regular ones.
 
 You might notice that in addition to the regular sim components, the wizard added a `Magic Shovelling Proxy` to the prefab. This is what makes shovelling from the HUD work, so leave it there.
 
@@ -15,7 +15,7 @@ This connection will be severed once we delete the dynamo, but that calculator (
 
 <img alt="32 2-calculator" src="https://github.com/user-attachments/assets/1d9f88c9-3c53-4444-a024-87eb2dbc3d22" />
 
-Also note that ports are not automatically removed from the "Neutral State Setters" of the `Base Controls Override Proxy`. The validator will warn you about it just in case. I will also remove the headlight decoder as this loco does not have headlights.
+Also note that ports are not automatically removed from the "Neutral State Setters" of the `Base Controls Override Proxy`. The validator will warn you about it just in case. I will also remove the headlight decoder as this loco does not have headlights, and the bell (similar removal process to the dynamo).
 
 This locomotives features 2 independent injectors. We could simplify it and either make one unusable, or have both control the same port. It's a bit eh though, so let's instead use one of CCL's components that can double a control into 2 additive ones. We don't want to destroy connections the injector has however, so before deleting let's disable the automatic connection removal.
 
@@ -37,8 +37,58 @@ We got 1 error that we'll take care of in the next section, and invalid connecti
 
 Now, let's go over the various sim components.
 
-### Components and Stats
+# 2. Components and Stats
 
 To finalise the core simulation of the loco, we need to give the loco it's "real stats". We'll take this chance to understand the components a bit more too.
 
-[`<< PREVIOUS STEP <<`](https://github.com/derail-valley-modding/custom-car-loader/wiki/Tutorial-%E2%80%90-Steam-%E2%80%90-6.-Locomotive-Prefab-Basics)
+Starting from the top, we have a bunch of controls. These mostly use the `External Control Definition Proxy`, and some of them have the `Overridable Control Proxy`. This script is used for a bunch of controls (which are shown in its dropdown), and should *always* be present for them. It's what allows the game to detect the ports for multiple things, like the HUD.
+
+Some controls have specialised scripts, like the Reverser. In this case, it has a built-in port that converts the control range (0 - 1) to the normal "reverser range" (-1 - 1). The whistle (horn) also has a more specialised script due to being able to either rest at 0 (most locos), or at 0.5 (DE6).
+
+For the injector, we have this `Doubled Control Definition`, which splits the full range of the control equally between 2 ports. This means the HUD shows 1 control, that can control the other 2, while physical interaction lets you work each individually.
+
+After the controls, we have a helper component that defines a custom port. This one is used for the number of powered axles, important for traction calculations. Some locomotive types provide this value in a different way (like DEs with 1 TM per axle).
+
+The water detector is used to know when the locomotive is underwater, which will extinguish the fire.
+
+> [!IMPORTANT]
+> The coal dump control has a default of value of 0.5, and should remain this way to work correctly. This is a limitation from how it is implemented ingame.
+
+The firebox is our first complex object. Besides its own stats, it has a bunch of other components attached. Usually, you only need to adjust the capacity values and the burn time of coal.
+
+* The Sim Controller connects the outside with the firebox, so that shovelling, lighters and all that works.
+* The Engine On Reader tells the game which port is used to know the engine is working.
+* The Power Off Control is yet another specialised overridable control, and in this case connects directly to the firebox rather than having a separate control.
+* The Environment Damager allows the engine to have emissions. You can have multiple in a single locomotive.
+* The Resource Mass provides the mass of the coal in the firebox so that it contributes to the locomotive's weight.
+
+The consumption calculator is as mentioned before a simple adder, for the total steam consumed by the appliances and systems of the locomotive.
+
+The boiler is our next complex object. Most of its values are also derived from the real locomotive.
+
+* The Sim Controller, like the firebox one, connects the outside. In this case, it's just to get the angle of the locomotive.
+* The Explosion Activation is what makes it go boom once the simulation tells it the boiler died. You don't need to change anything here, but you must add the anchor where the explosion happens.
+* The Resource Mass this time provides the mass of the water in the boiler.
+
+The compressor usually needs to changes in the steam locomotives. The Sim Controller connects the brake system to the simulation (as mentioned before, the brakes aren't part of the simulation, which allows them to exist on all rolling stock).
+
+The lubricator is the same. The control has a smoothing component, because we're using a button. This makes the motion look smoother than going straight from stopped to full speed. You can use the same kind of setup on other things too.
+
+The oiling points are setup in 2 parts: here we just set the settings of each oiling point, and their number. Once again, there's usually no need to change anything besides the count.
+
+The steam engine makes up the entire steam chest and piston mechanism. Like before, you'll want to use the real life numbers here whenever possible. The steam chest includes the entire pipe system between the boiler and the pistons themselves, which might not really be a value you have, so you'll have to make some guesses in this section. The water and damage values usually do not require any changes either, but you might wish to change the condensation rate. The S060 has a lower value than the S282, meaning the cylinders build up water slower, so you have to open the cylinder cocks less when shunting.
+
+The exhaust component controls most passive steam values. You might only need to change the passive exhaust on your locomotive.
+
+The traction component doesn't need any setup itself, but it has a component that will *feed* the values from the outside to the simulation, similarly to the sim controllers of the firebox and boiler. It also has the Wheelslip Controller, that once again doesn't need any setup changes. Usually, the difference here stems from how different drivetrains lend themselves to different wheel RPMs.
+
+The `tenderWater` and `tenderCoal` components are here to make the tender resources available to the locomotive. Similarly to the powered axles helper port, we use the `Configurable Ports Definition Proxy` to define ports for the values we were sending from the tender. For each consumer in the tender, we have a provider in the loco, and vice versa.
+
+> [!NOTE]
+> If you're making a tank engine, then you have the containers themselves here, without broadcast providers/consumers.
+
+Finally, the lamps. As mentioned, they're actually for use with the HUD, rather than being real lamps, since steam locomotives usually don't have those. The default values are correct for these lamp types, so they shouldn't be changed. The one with higher warning thresholds is connected to the lubricator. The other is connected to the oiling points, and will be triggered as soon as any of them reach those thresholds.
+
+And that covers the basic simulation parameters. This means we can now start making the actual control objects. If we need any new controls, we'll just add them as we go.
+
+[`<< PREVIOUS STEP <<`](https://github.com/derail-valley-modding/custom-car-loader/wiki/Tutorial-%E2%80%90-Steam-%E2%80%90-6.-Locomotive-Prefab-Basics) [`>> NEXT STEP >>`](https://github.com/derail-valley-modding/custom-car-loader/wiki/Tutorial-%E2%80%90-Steam-%E2%80%90-8.-Locomotive-Interior-Prefab)
