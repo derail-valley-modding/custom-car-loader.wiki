@@ -91,4 +91,31 @@ Finally, the lamps. As mentioned, they're actually for use with the HUD, rather 
 
 And that covers the basic simulation parameters. This means we can now start making the actual control objects. If we need any new controls, we'll just add them as we go.
 
+# 3. Wheel Rotation
+
+Before that however, we will take the chance while we have the main prefab still open to add the powered wheels.
+
+Near our wheel rotation component for the unpowered wheels, we add the `Powered Wheels Via Animation Proxy`. Here we'll link the animator controller(s) for the valve gear and wheels.
+
+Now, let's create an empty Animator Controller asset. We open it, and add 2 float parameters: `SpeedMultiplier` (must have that name) and `Cutoff` (you can set this one to whatever). The `SpeedMultiplier` will be used to control how fast the animation plays, and `Cutoff` will be used to blend between cutoff states.
+
+> [!NOTE]
+> It is not required to do cutoff this way, but it's probably the easiest one.
+
+For your model, you should export 3 versions of the valve gear animation: one with the cutoff set to full forwards, one set to neutral, and another set to full backwards. The animation should always be exactly 1 rotation of the wheels, always in the same direction. Back in the controller, we add a new blend tree.
+
+<img alt="34 1-blend_tree" src="https://github.com/user-attachments/assets/0518e15d-f7f2-4153-8736-80963a27abd3" />
+
+Set the blend tree's speed multiplier to use the `SpeedMultiplier` parameter. Open the tree itself, and set it to use the cutoff as its parameter. Then, add the 3 motions, uncheck "Automate Thresholds", and set them to go from -1 to 1.
+
+<img alt="34 2-blend_tree_setup" src="https://github.com/user-attachments/assets/2dc4cd9d-5526-45a6-a8e1-635f932f5841" />
+
+Back on the prefab, just like we did before, let's add an `Animator Port Reader Proxy`, and set it to use the `reverser.REVERSER` port to the change the `Cutoff` parameter.
+
+Now, let's add the `Powered Wheels Manager Proxy` (it usually is on a separate object, but in this case we can add it to the wheel rotation as it is so simple). Next, we add the `Powered Wheel Proxy` to the `[axle]` objects in the bogies that correspond to our powered wheels, and link them here. The powered wheel scripts have a field for a transform, however we are using an animation, so they are not required to be set.
+
+Finally, let's repeat the setup we did on the tender for the wheel sparks. We will also add a `Wheelslip Sparks Controller Proxy`, as besides the wheel *slide* effects, that happen when braking too much, we have slip, from applying too much power. Once again, move the spark anchors of the non-pivoting wheels outside the bogie objects.
+
+And that's it, we have working valve gear animations.
+
 [`<< PREVIOUS STEP <<`](https://github.com/derail-valley-modding/custom-car-loader/wiki/Tutorial-%E2%80%90-Steam-%E2%80%90-6.-Locomotive-Prefab-Basics) [`>> NEXT STEP >>`](https://github.com/derail-valley-modding/custom-car-loader/wiki/Tutorial-%E2%80%90-Steam-%E2%80%90-8.-Locomotive-Interior-Prefab)
