@@ -33,6 +33,10 @@ The last control we have in the interior is the reverser, which we'll make using
 
 Now add 2 scripts to the root of the prefab: the `Interior Controls Manager Proxy`, which will let us reverse the HUD controls, and the `Loco Controls Reader Proxy`, where we set up the control references. Remember to link the objects with the controls in them, not their parents. Any control not here is automatically assigned. We'll also turn off "Electrics Fuse Affects Indicators" in the ICM so that they work even without electricity (even if the fuses on them aren't set, this still must be disabled). As for filling the reverse list, we'll see which ones need it after we test the loco.
 
+### External Interactables
+
+We repeat what we've done for the external interactables prefab. Let's start with the levers and rotaries, before we head to the most finicky control type, the pullers. For outside controls, you might not need to add interaction areas, as there's usually less interference from other things to use them.
+
 # 2. Indicators
 
 Now let's setup the indicators. This is once again the exact same process we've used for the tender. For gauges, you'll want the gauge type, but sometimes, the gauge lagging type is more appropriate. Those times are usually things that have fast deltas (values change very quickly), since the gauge will smooth this change so it looks more natural. In our case, this will be speedometer, and the chest pressure.
@@ -57,11 +61,46 @@ We'll also make this a bit fun by making the sightglasses themselves controls. S
 
 ### Firebox
 
-The firebox is a mix of control and indicator. The creation process is a bit complex so CCL provides a quick way to set one up through the context menu, so we'll do that and go through what each thing does.
+The firebox is a mix of control and indicator. The creation process is a bit complex so CCL provides a quick way to set one up through the context menu, so we'll do that and go through what each thing does. After adding a firebox through the wizard, set its position to match the firebox opening of the loco.
 
-Just like we did with the controls, we'll add a `Loco Indicators Reader Proxy` and link everything up. At this point, you may notice that there's quite a few indicators we don't have, and whose gauges don't really exist. So we'll create a bunch of dummy indicators (invisible gauges with an empty object as a needle) for them. Do remember some of these indicators are outside, in the interactables, so no need to make dummies for those.
+* Fire Obj and Sparks Obj: these are the particle effects for the fire and sparks. The wizard adds a component that copies the original system used by the game at runtime, but you can use your own particle systems instead. If you're using the copiers, the cyan lines show the emission direction, which should be upwards for the fire, and out of the firebox for the sparks.
+* The Coal Collider isn't linked here, since all colliders under this object act the same as it, but it is where you must use the shovel to transfer coal into the firebox. It should be placed inside the firebox, and scalled to cover the opening.
+* The Helper Trigger VR is a collider used to help shovelling in VR, as the shovel collision box might not work nicely with the loco's own collisions. It's placed outside the firebox, covering it.
+* The Ignition Collider is the one that must be interacted with to start the fire. It is placed inside similarly to the coal collider.
+* The renderers are the objects that you want to light up with the fire. This is usually the coal itself, and possibly the firebox.
+  * Note that the material assigned to these renderers must have emission active (screenshot below is with full emission for show, but set it to pure black).
+* The Fire Light is the light emitted from the firebox to the cab. It should be able to reach the back walls of the cab (which might be the tender).
+* The Fill Light is the light inside the firebox itself.
+* The Bounce Light is the light used to fake the reflection from the back wall to the front of the cab.
+* The `[animation_pose_target]` is a special object that isn't linked either, but if present, will be used to place the lighter when you interact with the ignition.
+
+<img alt="38-firebox" src="https://github.com/user-attachments/assets/3dd7aab3-2f9b-48ef-afbd-a640f0a747a2" />
+
+Now, we'll have to add the actual indicator so that the coal works as expected. Usually a slider is good here, that moves the mesh downwards. You can also scale or rotate it to better fit your vision.
+
+Finally, let's take a look at the `Item Use Target Proxy`. This lets us designate other colliders to act in conjunction with this object, by redirecting interactions back to this. We'll link here the collider that covers the firebox opening in the firebox door's interaction area, to make things easier to use. In that collider, we'll also add the `Item Use Redirect Proxy` and link it back to this one.
+
+### Dummies
+
+Just like we did with the controls, we'll add a `Loco Indicators Reader Proxy` and link everything up. At this point, you may notice that there's quite a few indicators we don't have, and whose gauges don't really exist. So we'll create a bunch of dummy indicators (invisible gauges with an empty object as a needle) for them. Do remember some of these indicators are outside, in the interactables, so no need to make dummies for those. You can also make the fire particles move with the coal, which can improve the visuals.
+
+For the last 3 indicators, it's a bit odd but they effectively behave like lamps. "Water In Cylinder" uses the `WATER_IN_CYLINDERS_NORMALIZED` port, and has a range of 0 to 1, and "Cyl Cocks Popped" uses the `IS_CYLINDER_CRACKED` port, also with a range of 0 to 1. The temperature one is unused currently, but is set up in the base game locomotives to the range 0 to 1200.
 
 > [!NOTE]
 > If you have a tender engine, remember that the indicators used for the resource models already work for the reader.
+
+### External Interactables
+
+Once again, we repeat the process we just did for the external interactables.
+
+# 3. Lamps
+
+Lamps are setup almost the same way as the other (context menu -> wizard -> settings), and even have an indicator (to change the emission and light up objects), but rather than reading from generic ports, you want to read from specialised sim components, as they output specific state values to make the lamp behave the way it should.
+
+# 4. Oiling Points
+
+# 5. Particles
+
+Yes, we do have a particle system in the interior, which is very easy to setup. We use the context menu on the root to create the "Boiler Water Drip" system, and just have to place the particles in the appropriate place. This system is used to show when the boiler has too much water, so a pipe in a high place is usually the right place to put it. Make sure the system points downwards. Since this particle system isn't in the main prefab, we must check "Self Initialization". We'll learn how this all works later, when we setup the particles for the main prefab.
 
 [`<< PREVIOUS STEP <<`](https://github.com/derail-valley-modding/custom-car-loader/wiki/Tutorial-%E2%80%90-Steam-%E2%80%90-7.-Locomotive-Simulation)
