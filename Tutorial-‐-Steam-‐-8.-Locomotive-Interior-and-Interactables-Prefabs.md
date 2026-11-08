@@ -37,6 +37,21 @@ Now add 2 scripts to the root of the prefab: the `Interior Controls Manager Prox
 
 We repeat what we've done for the external interactables prefab. Let's start with the levers and rotaries, before we head to the most finicky control type, the pullers. For outside controls, you might not need to add interaction areas, as there's usually less interference from other things to use them.
 
+For pullers, we will need a specific control setup. First, use the wizard to setup the control as usual. Now, we'll add a new object to use as a pivot to orient our puller, and then we set it as the parent of the control. Note the orientation, with the Y-axis pointing *opposite* the intended direction of movement (yellow).
+
+<img alt="39 1-puller_pivot" src="https://github.com/user-attachments/assets/3c3c1c3f-4f9c-4311-9258-38a909b57f5a" />
+
+> [!TIP]
+> Move the model outside the hierarchy of the control so you can easily set it up without needing to adjust it every time.
+
+Now the control object must be set to the local origin under the pivot. No rotation either. After this, we add an anchor as a sibling to the puller. The pullers let you use an automatic anchor, but that requires the puller control to be placed at the midpoint. This anchor is just an empty object, placed at the midpoint of your puller's travel. I want it to move 45 cm (0.45), so it is placed at -0.225 (-22.5 cm). Link this anchor in puller, after selecting "Use Custom Connection Anchor". We'll also set the "Linear Limit" to this value (0.225), because it is how much the puller can move away from the anchor in each direction.
+
+<img alt="39 2-puller_anchor" src="https://github.com/user-attachments/assets/6e0f2ab5-b12b-42c2-998a-fedc8af81d1a" />
+
+Once that is done, we will turn on "Use Stepped Puller". When this is off, the puller will try to spring back to its original position, which is not what we want here. Now we just need to configure the other settings the same way we do the other controls, and it's done.
+
+### Lubricator
+
 # 2. Indicators
 
 Now let's setup the indicators. This is once again the exact same process we've used for the tender. For gauges, you'll want the gauge type, but sometimes, the gauge lagging type is more appropriate. Those times are usually things that have fast deltas (values change very quickly), since the gauge will smooth this change so it looks more natural. In our case, this will be speedometer, and the chest pressure.
