@@ -52,6 +52,19 @@ Once that is done, we will turn on "Use Stepped Puller". When this is off, the p
 
 ### Lubricator
 
+The lubricator has some special setup. In truth, the lubricator handle is just a button, so let's go ahead and use the wizard as usual. To make it simpler, let's set our rotation to 0 on the newly created object. Now, we add the `Lubricator Ratchet Proxy` script to this so it acts as a pivot. This will let us rotate the control through the animation of the linkage from the wheels to the lubricator. Now on the button itself, we'll disable rigidbody and joints (we don't want the button to move anything after all), ensure the offset is 0, and turn on both toggle options. This will make it be active as long as we're clicking on it. Now, we add a `Rotator Port Reader Proxy` to the button, which will read the smoothed port, and will make it rotate when the button is pressed.
+
+<img alt="40 1-lubricator" src="https://github.com/user-attachments/assets/08404294-d7d8-4f76-95f2-2283398b9cac" />
+
+Now we go to our main prefab, and find the linkage that will power the lubricator. We'll add the `Lubricator Ratchet Driver Proxy` to it.
+
+<img alt="40 2-ratchet_driver" src="https://github.com/user-attachments/assets/43cfa6e4-3c20-4d8e-a6b8-bca411729c9e" />
+
+> [!IMPORTANT]
+> This only detects rotations done in the local **X** axis.
+
+I'll repeat these steps since there are 2 lubricators. Be aware however that there can only be 1 lubricator driver per loco, the others will be ignored. This means both lubricators will rotate at the same time. Since this is the same control but duplicated, it does not have the keyboard input scripts attached.
+
 # 2. Indicators
 
 Now let's setup the indicators. This is once again the exact same process we've used for the tender. For gauges, you'll want the gauge type, but sometimes, the gauge lagging type is more appropriate. Those times are usually things that have fast deltas (values change very quickly), since the gauge will smooth this change so it looks more natural. In our case, this will be speedometer, and the chest pressure.
