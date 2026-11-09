@@ -125,10 +125,17 @@ Once again, we repeat the process we just did for the external interactables.
 
 Lamps are setup almost the same way as the other (context menu -> wizard -> settings), and even have an indicator (to change the emission and light up objects), but rather than reading from generic ports, you want to read from specialised sim components, as they output specific state values to make the lamp behave the way it should.
 
+In our case, we're not adding any to the interior, only the dummy in the interactables. First, let's make a lamp for the lubricator. Once we use the wizard, we'll need to create a dummy renderer. This is just an empty gameobject with an empty mesh filter, and a mesh renderer. Our lamp also won't produce any sound, so we can switch the mixer group to "None". Just like with controls and indicators, we add a `Loco Lamp Reader Proxy`, and we link this one to the "Automatic Lubricator".
+
+We can just duplicate this dummy lamp and change the port to the oiling points one, and we have our oiling points dummy. Link it in the "Manual Lubricator" slot.
+
 # 4. Oiling Points
 
-# 5. Particles
+Oiling points are a split setup between the interactables and the main prefab. This is so that the oiling points can be moved with the valve gear, because as controls, they cannot be in the main prefab, where the valve gear is. So, in the main prefab, we'll place a `Position Sync Provider` on each spot we want an oiling point in (for a total of 6, unless you changed that value). These will each "Sync Tag" field, which must be unique. This is what will tell each point the position it will be in. We'll match vanilla naming and just go with "o0", "o1", "o2", etc. Easy to remember.
 
-Yes, we do have a particle system in the interior, which is very easy to setup. We use the context menu on the root to create the "Boiler Water Drip" system, and just have to place the particles in the appropriate place. This system is used to show when the boiler has too much water, so a pipe in a high place is usually the right place to put it. Make sure the system points downwards. Since this particle system isn't in the main prefab, we must check "Self Initialization". We'll learn how this all works later, when we setup the particles for the main prefab.
+> [!IMPORTANT]
+> Only the position is matched, not the rotation.
+
+Now on the interactables, we will not create the oiling points manually. You could, they're just a control and an indicator, with some sound effects and a `Position Sync Consumer Proxy` attached. However, that is a lot of work. So instead, we'll use the `Manual Oiling Point` component, which does all of this for your automatically. You just need to provide the correct sync tag, and chose which model to use. There is no need to position the cups to match the main prefab, as that will be done at runtime.
 
 [`<< PREVIOUS STEP <<`](https://github.com/derail-valley-modding/custom-car-loader/wiki/Tutorial-%E2%80%90-Steam-%E2%80%90-7.-Locomotive-Simulation)
