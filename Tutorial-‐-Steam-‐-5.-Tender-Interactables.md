@@ -118,4 +118,8 @@ We'll also add the labels for the controls that need them. For this, just use th
 
 And success! Our tender is fully working! Visually, we can do a few more things, but we'll leave that for after the locomotive. So export your tender, play with it ingame, and take a break to recover before we move into the real business.
 
+### Extra Bit
+
+Just like we did for the resource receptables, the layer of the colliders can be changed to interact with different things. We can use this to add some extra colliders on our tender doors that block the player. So just duplicate the existing colliders (only the ones relevant for blocking the player), and use the `Interior Non Standard Layer Proxy` to set them to the walkable layer.
+
 [`<< PREVIOUS STEP <<`](https://github.com/derail-valley-modding/custom-car-loader/wiki/Tutorial-%E2%80%90-Steam-%E2%80%90-4.-Simulation-Basics)
