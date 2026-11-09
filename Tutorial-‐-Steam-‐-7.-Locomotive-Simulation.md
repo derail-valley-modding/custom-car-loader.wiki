@@ -118,4 +118,8 @@ Finally, let's repeat the setup we did on the tender for the wheel sparks. We wi
 
 And that's it, we have working valve gear animations.
 
-[`<< PREVIOUS STEP <<`](https://github.com/derail-valley-modding/custom-car-loader/wiki/Tutorial-%E2%80%90-Steam-%E2%80%90-6.-Locomotive-Prefab-Basics) [`>> NEXT STEP >>`](https://github.com/derail-valley-modding/custom-car-loader/wiki/Tutorial-%E2%80%90-Steam-%E2%80%90-8.-Locomotive-Interior-Prefab)
+# 4. Handbrake
+
+Remember how the locomotive itself has no handbrake, only the tender? You might've noticed that the S282 still lets you change the handbrake from its own HUD. So, we'll add a `Virtual Handbrake Overrider` to the `[sim]` object, and configure it to the rear direction. We'll also add "Tender" to "Car Kinds", so that all tenders can share the handbrake when coupled.
+
+[`<< PREVIOUS STEP <<`](https://github.com/derail-valley-modding/custom-car-loader/wiki/Tutorial-%E2%80%90-Steam-%E2%80%90-6.-Locomotive-Prefab-Basics) [`>> NEXT STEP >>`](https://github.com/derail-valley-modding/custom-car-loader/wiki/Tutorial-%E2%80%90-Steam-%E2%80%90-8.-Locomotive-Interior-and-Interactables-Prefabs)
