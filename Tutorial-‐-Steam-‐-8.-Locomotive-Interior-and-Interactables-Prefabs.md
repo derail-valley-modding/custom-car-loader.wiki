@@ -108,6 +108,12 @@ Now, we'll have to add the actual indicator so that the coal works as expected. 
 
 Finally, let's take a look at the `Item Use Target Proxy`. This lets us designate other colliders to act in conjunction with this object, by redirecting interactions back to this. We'll link here the collider that covers the firebox opening in the firebox door's interaction area, to make things easier to use. In that collider, we'll also add the `Item Use Redirect Proxy` and link it back to this one.
 
+That redirection has another purpose, and that is to make some keyboard inputs work for the fire and shovelling. So in the control of the firebox door, we add the following script (in addition to the other input proxies added by the "Setup Control Inputs" wizard).
+
+<img alt="36 3-firebox_extra" src="https://github.com/user-attachments/assets/19fef433-50eb-4df1-91d3-872f74677010" />
+
+Since the "input" type proxies require a control, we couldn't add it directly to the firebox itself, so the redirect will do it for us.
+
 ### Dummies
 
 Just like we did with the controls, we'll add a `Loco Indicators Reader Proxy` and link everything up. At this point, you may notice that there's quite a few indicators we don't have, and whose gauges don't really exist. So we'll create a bunch of dummy indicators (invisible gauges with an empty object as a needle) for them. Do remember some of these indicators are outside, in the interactables, so no need to make dummies for those. You can also make the fire particles move with the coal, which can improve the visuals.
@@ -138,4 +144,4 @@ Oiling points are a split setup between the interactables and the main prefab. T
 
 Now on the interactables, we will not create the oiling points manually. You could, they're just a control and an indicator, with some sound effects and a `Position Sync Consumer Proxy` attached. However, that is a lot of work. So instead, we'll use the `Manual Oiling Point` component, which does all of this for your automatically. You just need to provide the correct sync tag, and chose which model to use. There is no need to position the cups to match the main prefab, as that will be done at runtime.
 
-[`<< PREVIOUS STEP <<`](https://github.com/derail-valley-modding/custom-car-loader/wiki/Tutorial-%E2%80%90-Steam-%E2%80%90-7.-Locomotive-Simulation)
+[`<< PREVIOUS STEP <<`](https://github.com/derail-valley-modding/custom-car-loader/wiki/Tutorial-%E2%80%90-Steam-%E2%80%90-7.-Locomotive-Simulation) [`>> NEXT STEP >>`](https://github.com/derail-valley-modding/custom-car-loader/wiki/Tutorial-%E2%80%90-Steam-%E2%80%90-9.-HUD%252C-Cab-and-Particles)
