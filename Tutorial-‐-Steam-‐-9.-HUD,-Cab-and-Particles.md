@@ -44,14 +44,30 @@ Particles are, once again, quickly made through the context menu. You do not nee
 
 Once we do, we just need to place the objects in the right places. These are all particle systems from the game, but you can use your own too.
 
+### Particle Port Readers Controller Proxy
+
+This is the main script controlling particles. For each group of particles, we have an entry in the "Particle Port Readers" section, which can have any number of updaters. Each updater reads a port, and can change any number of properties in the systems from its value, which gives you a lot of freedom to do all sorts of effects.
+
 ### Cylinder Cocks
 
-These particles are the ones coming out from near the cylinders with each chuff. It's important to position them right, or else the steam will look very weird.
+These particles are the ones coming out from near the cylinders with each chuff. It's important to position them right, or else the steam will look very weird. Adjust the curves so that they match the animation of your valve gear. You can use the buttons to quickly edit them to the correct ones.
+
+<img alt="42 1-cyl_cock_particles" src="https://github.com/user-attachments/assets/c68f79dd-514b-42fb-a4a2-f3d9da3c816f" />
+
+The setup will make particles only for a 2 cylinder setup, but you can add more. When you have 3 cylinders, they will be offset by 120 degrees, rather than 90, which means you must edit the curves manually to match that. With 4 or more, they're all offset by 90 degrees again.
 
 ### Smoke
+
+The smoke particles are easy, you just need to align them with the chimney. There's a second part of the setup in the main particle component, under the "Particle Color Port Readers" section. This controls the colour and density of the smoke, and is already configured for you too.
 
 ### Blowback Particles
 
 These are the fire particles that come out from the firebox when you don't have enough airflow and forget to close the door when entering a tunnel. You should place them near the stack, in the middle of the loco. The anchor child is then moved to the firebox's opening. Keep the forward axis pointing into the firebox.
+
+### Boiler Drip
+
+Separately from these, we have a special particle system in the interior prefab. This one is used as something of a warning, when your boiler has too much water. So let's use the context menu again to create the "Boiler Water Drip" template.
+
+You usually should position this one in a place above the top of the sightglass, where some water leakage may happen. If there are no suitable places, you can skip adding it, most people may not even realise this feature exists (did you?).
 
 [`<< PREVIOUS STEP <<`](https://github.com/derail-valley-modding/custom-car-loader/wiki/Tutorial-%E2%80%90-Steam-%E2%80%90-8.-Locomotive-Interior-and-Interactables-Prefabs)
