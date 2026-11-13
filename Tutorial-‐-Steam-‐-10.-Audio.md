@@ -34,11 +34,12 @@ These are the simplest audio objects you can have. For each audio you want, you 
 * Valve Gear (mechanism, damaged and no oil)
 * Crownsheet
 * Dynamo
+* Compressor
 * Lubricator
 
-We use the `Copy Vanilla Audio System` component to, quite literally, copy the audio system from the game. We just select which one we need, and then select the ports.
+We use the `Copy Vanilla Audio System` component to, quite literally, copy the audio system from the game. We just select which one we need, and then select the ports. It can be used for whistles and bells too, but usually those are the ones you want to change to custom the most.
 
-<img alt="43 1-copy_audio" src="https://github.com/user-attachments/assets/7e796b4b-7869-4485-8a35-191d531a3289" />
+<img alt="43 1-copy_audio" src="https://github.com/user-attachments/assets/13e62eba-01b9-4cf6-af38-8ea00eee014d" />
 
 > [!NOTE]
 > You will get the following warning in the console: `Enum VanillaAudioSystem has multiple entries with the same display name, this prevents selection in EnumPopup.`
@@ -56,5 +57,32 @@ For the cylinder cocks, we require special setup, to ensure they remain synchron
 The chuff setup is extremely complex, if done manually. There will be an overview below about it, but here we will instead use the `Copy Chuff System` component. This is instead just linking ports, and will work with most locomotives (even with more than 2 cylinders).
 
 # 2. Custom Audio
+
+To use custom audio, we 3 things: the audio definition, the port reader, and the layers. The first one, the `Layered Audio Proxy`, is what holds it all together, and sets the basic settings. Layers can override these individually. The `Layered Audio Port Reader` lets the simulation control the audio, the same way we have control or indicator readers. It also lets you map a value from the simulation into one more suited for the audio without requiring more sim components or big math.
+
+<img alt="44 1-layered_audio" src="https://github.com/user-attachments/assets/734ea9a3-325e-4399-9774-7aa631904678" />
+
+Now, we can add the audio layers, using the button in the layered audio. This will create a child a with the `Audio Layer Proxy` (which will have the settings), the audio source that plays it, and a `Doppler Proxy`. That last one is required for the audio to pitch up and down when it approaches or goes away from the camera, so leave it there. In the previous section, where there were optional fields for the audio source positions, it was because of these layers.
+
+Now, to prepare the whistle, I want to use at least 2 layers: one for the steam sound effect, and another for the whistle itself. This way, I can make the steam sound start before the whistle itself, and give it different range properties, so that it is only heard closer to the locomotive. For the steam sound, I'll use a sound grabber on the audio source to get the one from the base game.
+
+<img alt="44 2-steam_layer" src="https://github.com/user-attachments/assets/0493b350-15f2-4d57-8aa0-cc5e516fb9df" />
+
+The steam has a volume spike before fading out and rising again. This will make it sound before the whistle itself, then lowers so that the whistle is heard, and gets boosted once more to show the full force of steam.
+
+For the whistle itself, I want it to start playing just after the steam does, and it is a stronger volume raise. This audio source also has a much larger range than the steam, so it'll be heard from further away.
+
+<img alt="44 3-chime_layer" src="https://github.com/user-attachments/assets/1a0d81a2-6ae7-4f6a-8f1e-9fac5859a011" />
+
+It also features a pitch curve, so a weaker whistle will sound lower pitched than a full blast one.
+
+> [!WARNING]
+> DV does not support ambisonic audio. If you use it, be prepared for errors in the log.
+
+### Custom Chuffs
+
+To setup custom chuffs, we have the `Chuff Clips Sim Reader Proxy`. This is a rather large component which expects a lot of different sound clips. We need:
+
+* Chuff
 
 [`<< PREVIOUS STEP <<`](https://github.com/derail-valley-modding/custom-car-loader/wiki/Tutorial-%E2%80%90-Steam-%E2%80%90-9.-HUD,-Cab-and-Particles)
