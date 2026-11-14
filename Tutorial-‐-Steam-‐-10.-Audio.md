@@ -83,6 +83,9 @@ It also features a pitch curve, so a weaker whistle will sound lower pitched tha
 
 To setup custom chuffs, we have the `Chuff Clips Sim Reader Proxy`. This is a rather large component which expects a lot of different sound clips. We need:
 
-* Chuff
+* Chuff clips: these are individual chuff clips that play at lower speeds, so we can afford individual sound effects. They are divided into low, medium and high pressure versions.
+* Water chuff clips: similar to the chuffs, but these are played when there is water in the cylinders.
+* Ash chuff clips: ditto, but this time used when ashes are being sucked (reversed reverser).
+* Chuff/water/ash loops: because playing individual sound clips for every single chuff overwhelms the audio engine, you must fall back to a looping sound. These should have 4 beats per loop, and you can configure at which frequency they should play.
 
 [`<< PREVIOUS STEP <<`](https://github.com/derail-valley-modding/custom-car-loader/wiki/Tutorial-%E2%80%90-Steam-%E2%80%90-9.-HUD,-Cab-and-Particles)
