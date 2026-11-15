@@ -1,0 +1,31 @@
+# 1. Prefab
+
+With everything else done, we can now finalise our prefab. This is just ensuring everything is in the right place, and adding extra utility.
+
+In our case, we'll add one of CCL's custom components, the `Keep Coupled Interior Loaded`, to the tender. This is because the locomotive's cab is quite small, and the tender has floor space, so a player might step outside the locomotive while driving. Normally this means the interior of the locomotive will despawn, which we don't want as the controls are still within range. Placing them in the external interactables would be excessive, so this component fixes that.
+
+# 2. Liveries
+
+The base game locomotives all only have a single livery, but support paints, while the wagons have no paint support, but multiple liveries. Here, we will have both. Paint setup is more complex so we'll cover that in another section. For now, we just want 2 different liveries, with some slight model changes between them.
+
+The first step is to create 2 prefab variants out of our existing prefab. This will let us keep a common base we can edit at anytime, which will propagate the changes to the liveries. This is done with both the tender and the loco.
+
+<img alt="45-prefabs" src="https://github.com/user-attachments/assets/def5041e-2f8a-41a2-b9bb-399424db600b" />
+
+In here, the base prefab includes all models, disabled. In the prefab variants, I have enabled the corresponding logo object. Now duplicate the original livery asset, and we edit them to each link to the new prefabs, and their names. The external interactables/interior is shared, so there is no need to duplicate those. Don't forget to link the 2nd livery in the cartype.
+
+You should sort the files for each livery in separate folders, to prevent CCL's port linking to show a duplicated list of all ports.
+
+### Trainsets
+
+Now that we have the liveries, we need to setup the trainsets. These are what CCL uses to know which vehicles should be together, and is also used by other mods (like Loco Ownership) and the base game (teleporting the loco) for the same purpose. Since trainsets are livery based, we needed to make the separate liveries before we could fill them in.
+
+# 3. Catalogue
+
+The loco catalogue is quite simple.
+
+# 4. Tutorial
+
+Now, let's add the tutorial.
+
+[`<< PREVIOUS STEP <<`](https://github.com/derail-valley-modding/custom-car-loader/wiki/Tutorial-%E2%80%90-Steam-%E2%80%90-10.-Audio)
