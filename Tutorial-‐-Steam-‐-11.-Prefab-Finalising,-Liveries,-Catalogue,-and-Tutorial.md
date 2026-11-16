@@ -22,10 +22,12 @@ Now that we have the liveries, we need to setup the trainsets. These are what CC
 
 # 3. Catalogue
 
-The loco catalogue is quite simple.
+The loco catalogue is quite simple, you just have to fill in the information for your loco. The catalogue asset is created through the context menu. You can check [the relevant wiki page](https://github.com/derail-valley-modding/custom-car-loader/wiki/Catalog-Page) for more information.
+
+Once done, just link it in one of your liveries. Each livery can have 1 page, however it isn't really necessary to do so as the information should be the same on all.
 
 # 4. Tutorial
 
-Now, let's add the tutorial.
+Now, let's add the tutorial. You can use the default game tutorials, which will work on most locomotives. Diverting too much from the base game however will require using a custom tutorial. For a simple steam loco, we can just use the normal tutorial. For this to work, ensure the loco is using the `Steam Tender Auto-Couple Mechanism Proxy`. All other coupling components will require a custom tutorial.
 
 [`<< PREVIOUS STEP <<`](https://github.com/derail-valley-modding/custom-car-loader/wiki/Tutorial-%E2%80%90-Steam-%E2%80%90-10.-Audio)
