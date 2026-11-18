@@ -1,8 +1,12 @@
-# 1. Prefab
+# 1. Prefabs
 
 With everything else done, we can now finalise our prefab. This is just ensuring everything is in the right place, and adding extra utility.
 
 In our case, we'll add one of CCL's custom components, the `Keep Coupled Interior Loaded`, to the tender. This is because the locomotive's cab is quite small, and the tender has floor space, so a player might step outside the locomotive while driving. Normally this means the interior of the locomotive will despawn, which we don't want as the controls are still within range. Placing them in the external interactables would be excessive, so this component fixes that.
+
+We also need to add the `Explosion Model Handler Proxy` to the locomotive. This will be what changes the model and/or materials for the loco. If you want to swap game objects, you'll need to create a prefab corresponding to that new object.
+
+While that component works for the main prefab, the interior and interactables are quite different. Instead of a script that changes them, we instead have a prefab that is almost the same as the original, except with the materials applied. So we can quickly create a variant for both the interior and interactables, and assign the exploded material to all renderers. Don't forget to link these new prefabs in the livery.
 
 # 2. Liveries
 
