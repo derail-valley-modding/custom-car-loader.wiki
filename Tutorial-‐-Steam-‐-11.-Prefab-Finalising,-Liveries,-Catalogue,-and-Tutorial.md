@@ -32,6 +32,8 @@ Once done, just link it in one of your liveries. Each livery can have 1 page, ho
 
 # 4. Tutorial
 
-Now, let's add the tutorial. You can use the default game tutorials, which will work on most locomotives. Diverting too much from the base game however will require using a custom tutorial. For a simple steam loco, we can just use the normal tutorial. For this to work, ensure the loco is using the `Steam Tender Auto-Couple Mechanism Proxy`. All other coupling components will require a custom tutorial.
+Now, let's add the tutorial. You can use the default game tutorials, which will work on most locomotives. Diverting too much from the base game however will require using a custom tutorial. For a simple steam loco, we can just use the original tutorial. For this to work, ensure the loco is using the `Steam Tender Auto-Couple Mechanism Proxy`. All other coupling components will require a custom tutorial.
+
+Tutorials will automatically skip any missing components, so you don't have to worry about that even when using base game ones. Do note that when using dummies, you might want to reposition those objects to ensure the tutorial doesn't point to a weird place.
 
 [`<< PREVIOUS STEP <<`](https://github.com/derail-valley-modding/custom-car-loader/wiki/Tutorial-%E2%80%90-Steam-%E2%80%90-10.-Audio)
