@@ -21,4 +21,13 @@ Now, we can finally setup how paints are replaced. For each supported paint, we'
 
 We can now duplicate this one and assign the substitute materials we want for each paint.
 
+# 2. Procedural Materials
+
+CCL has a utility that allows you to transform your materials into others, by combining them with features from the base game. This is what procedural materials are about. All we need is to create a `Procedural Materials` asset, link it in the pack, and assign the materials we want to change (usually exploded stuff or primers).
+
+<img alt="46 2-procedural_materials" src="https://github.com/user-attachments/assets/a85f71ef-29e4-492b-9d0b-a0cb09737124" />
+
+> [!IMPORTANT]
+> For this to work, you need dummy textures assigned to the parts of the materials that will be changed. CCL provides some templates which you can duplicate and use safely.
+
 [`<< PREVIOUS PAGE <<`](https://github.com/derail-valley-modding/custom-car-loader/wiki/Tutorial-%E2%80%90-Steam-%E2%80%90-11.-Prefab-Finalising,-Liveries,-Catalogue,-and-Tutorial)
