@@ -191,3 +191,15 @@ For Paint.NET users, you can import this file as a palette: [dv-vehicles.txt](ht
 # TextMeshPro
 
 If you need to use TMP, you **MUST** use the same version Derail Valley uses: `2.2.0-preview3`.
+
+# Modelling Software Tips
+
+### Blender
+
+When exporting to .fbx, to ensure no scale issues are present, be sure to change the transform setting "Apply Scalings" to `FBX All`.
+
+For animations, do not use `Simplify`.
+
+### 3dsMax
+
+When exporting to .fbx, uncheck "Automatic" in the units dropdown, and select `Meters`.
