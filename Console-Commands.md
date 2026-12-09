@@ -4,13 +4,17 @@ CCL provides some console commands for certain functionality.
 
 * Prints all custom car types added by CCL, optionally with liveries.
 
-### `CCL.LoadFailures`
+### `CCL.Failures`
 
-* Prints all car load failures.
+* Opens the failures window.
 
 ### `CCL.AddPortPlotter [<id>]`
 
 * Adds or gets a SimPortPlotter to the vehicle with the provided ID or, if no ID is provided, the last used locomotive.
+
+### `CCL.AddDataRecorder [<id>]`
+
+* Adds or gets a SimDataRecorder to the vehicle with the provided ID or, if no ID is provided, the last used locomotive.
 
 ### `CCL.Trainset [<id>]`
 
